@@ -25,7 +25,7 @@ Enter the **Secret Key** as provided in your Crédit Agricole contract. You rece
 ### Authorization and Capture
 Two payment actions are generally available:
 
-* **Authorization:** The amount will be authorized only. You need to  capture it manually later.
+* **Authorization:** The amount will be authorized only. You need to capture it manually later.
 * **Capture:** The amount will be deposited immediately and automatically.
 
 Depending on the payment method, you can execute either:
@@ -35,3 +35,17 @@ Depending on the payment method, you can execute either:
 * **Capture** only.
 
 For further payment-method-specific configuration, go to the respective payment method configuration page.
+
+
+### Payment Method Logos
+The Crédit Agricole PrestaShop Module is equipped with default images of payment method logos/icons. You can replace them with your own payment method images:
+
+ 1. **Requirement:** The Crédit Agricole PrestaShop Module must be [installed](Installation) on your server.
+ 2. On your server, go to ``creditagricolepaymentgateway``/``views``/``img``/``paymenttypes``.
+ 3. Replace the logos/icons there with your own.
+    - Use the same names as for the default images.  
+    - Format of images must be ``Credit_Agricole_.png``.  
+    - You can find the default images in the [Crédit Agricole PrestaShop Module Repository](https://github.com/epaiement-up2pay/prestashop/tree/master/creditagricolepaymentgateway/views/img/paymenttypes).
+
+> _A subsequent update of the Crédit Agricole PrestaShop Module overwrites all customized images with the latest standard version._  
+> _After an update you have to change your payment method logos/icons again._

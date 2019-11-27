@@ -59,7 +59,7 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
     It shows all available post-processing operations, e.g.:
-    ![Crédit Agricole Payment Gateway Transactiondetails](img/old/Credit_Agricole_poipia-transaction-details.png)
+    [![Crédit Agricole Payment Gateway Transactiondetails](img/old/thumbs/Credit_Agricole_poipia-transaction-details_scal.png)](img/old/Credit_Agricole_poipia-transaction-details.png) </br>
 
 Payment On Invoice / Payment In Advance supports the post-processing operation **Cancel.**
 

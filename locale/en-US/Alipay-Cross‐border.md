@@ -29,7 +29,7 @@ Enable this feature to send the descriptor with each request/response.
 ## Send Additional Information
 If this feature is set to **YES,** additional data will be sent for the purpose of fraud protection. This additional data includes billing/shipping address, shopping basket, and descriptor.
 
-*Note: The additional information includes the descriptor even if the descriptor option is set to* **No.**
+*Note: The additional information includes the descriptor even if the descriptor option is set to* **NO.**
 
 # Supported Post-Processing Operations
 

@@ -20,7 +20,7 @@ Le module PrestaShop Crédit Agricole prend en charge les modes de paiement suiv
 
 * [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
 * [Alipay Cross-border](Modes-De-Paiement-Alipay-Cross‐border)
-* [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Wirecard)
+* [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Crédit-Agricole)
 * [iDEAL](Modes-De-Paiement-iDEAL)
 * [Masterpass](Modes-De-Paiement-Masterpass)
 * [Paiement sur facture / Paiement anticipé](Modes-De-Paiement-Paiement-sur-facture-et-Paiement-anticipé)

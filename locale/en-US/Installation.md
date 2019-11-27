@@ -7,6 +7,7 @@ Install/activate on your web server:
 * PrestaShop
 
 Install the following PHP libraries/modules:
+* simplexml
 * cURL
 * ZIP
 * zlib
@@ -32,5 +33,5 @@ Install the following PHP libraries/modules:
 
 4. The installation process is completed. Click [**Configure**](Configuration) to configure the module separately for each payment method: </br>
   ![Install_V2_3](img/Credit_Agricole_Installation_v2_3_ed_sp.png) </br>
-  
+
     > _If the installation fails due to a server timeout, you need to change a setting in your **php.ini** file. Open **php.ini** and increase the_ ``max_execution_time`` _value (default: 30 sec)._

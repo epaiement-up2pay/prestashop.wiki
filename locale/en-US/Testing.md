@@ -30,7 +30,7 @@ These are the test credentials for the respective payment method environment:
 > For additional information and test credentials, see
 > - [Credit Card Test Credentials](https://doc.wirecard.com/CreditCard.html#CreditCard_TestCredentials)
 > - [Non-3D Test Credit Cards](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_Non3D_Process)
-> - [3D Test Credit Cards](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D) 
+> - [3D Test Credit Cards](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D)
 
 ### Testing Alipay Cross-border Payments
 
@@ -40,7 +40,7 @@ These are the test credentials for the respective payment method environment:
 
 > For additional information and test credentials, see [Alipay Cross-border Test Credentials](https://doc.wirecard.com/API_AlipayCrossBorder.html#AlipayCrossBorder_TestCredentials).
 
-### Testing Guaranteed Invoice by Wirecard Payments
+### Testing Guaranteed Invoice by Crédit-Agricole Payments
 
 Enter a date of birth (Minimum age: 18).
 
@@ -76,7 +76,7 @@ No further input required.
 
 | Name | IBAN |
 | --- | --- |
-| Jane Doe | DE98ZZZ09999999999 |
+| Jane Doe | DE42512308000000060004 |
 
 > For additional information and test credentials, see [SEPA Direct Debit Test Credentials](https://doc.wirecard.com/SEPA.html#SEPADirectDebit_TestCredentials).
 

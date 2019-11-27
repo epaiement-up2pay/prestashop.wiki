@@ -10,7 +10,7 @@ Avec le prélèvement SEPA Core, les créanciers peuvent encaisser des paiements
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
   [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
-  
+
 4. Sélectionnez l’onglet **Prélèvement SEPA** pour ouvrir la page de configuration:
   ![Configuration SEPA Direct Debit](img/Credit_Agricole_SEPA_Direct_Debit_configscreen_ed.png) </br>
 
@@ -33,10 +33,10 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Pr
 **1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
 
    * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **autorisation.**
-   
+
 
 **2. Capture de données:** Les paiements des commandes sont capturés/facturés automatiquement.
-   
+
    * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **débit.**
 
 Pour les paiements par prélèvement SEPA, une notification de prélèvement SEPA dûment remplie est obligatoire. Par conséquent, les paiements par prélèvement SEPA sont en attente pendant au moins deux jours.
@@ -72,7 +72,7 @@ Définissez cette option sur **OUI** pour afficher un champ de saisie du code BI
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
   [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
-  
+
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
@@ -80,7 +80,7 @@ Définissez cette option sur **OUI** pour afficher un champ de saisie du code BI
 
 5.  Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
 Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.:
-  ![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/old/Credit_Agricole_sepa-transaction-details.png) </br>
+  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/old/thumbs/Credit_Agricole_sepa-transaction-details_scal.png)](img/old/Credit_Agricole_sepa-transaction-details.png) </br>
 
 Le prélèvement SEPA demande un certain temps avant que la transaction ne soit confirmée. *Les transactions ne sont visibles dans la table des transactions que si leur statut a été validé avec succès.*
 

@@ -78,7 +78,7 @@ Set this feature to **YES** to display an input field for the consumer's BIC dur
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
     It shows all available post-processing operations, e.g.:</br>
-    ![Transactiondetails](img/old/Credit_Agricole_sepa-transaction-details.png) </br>
+    [![Transactiondetails](img/old/thumbs/Credit_Agricole_sepa-transaction-details_scal.png)](img/old/Credit_Agricole_sepa-transaction-details.png) </br>
 
 SEPA Direct Debit requires some time to confirm a transaction. *Transactions are only visible in the transaction table if they have been confirmed as successful.*
 
