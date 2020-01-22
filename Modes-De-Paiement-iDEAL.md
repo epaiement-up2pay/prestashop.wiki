@@ -1,18 +1,18 @@
 iDEAL est le mode de paiement de ventes en ligne le plus répandu aux Pays-Bas. Les consommateurs peuvent effectuer des achats en ligne par virement direct à partir de leurs comptes bancaires. iDEAL est accepté par les plus grandes banques néerlandaises et les transactions de paiement sont exécutées en ligne via le système bancaire.
 
 # Configuration iDEAL
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
   
 4. Sélectionnez l’onglet **iDEAL** pour ouvrir la page de configuration:
   ![Configuration iDEAL](img/Credit_Agricole_iDEAL_configscreen_ed.png) </br>
 
 ## Action de paiement
-Le paiement avec le mode de paiement iDEAL n’admet que l’option **Capture de données** et la transaction **débit** est déclenchée avec le mode de paiement iDEAL.
+Le paiement avec le mode de paiement iDEAL n’admet que l’option **Achat** et la transaction **débit** est déclenchée avec le mode de paiement iDEAL.
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
@@ -35,12 +35,12 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -54,6 +54,8 @@ Toutes les opérations de traitement ultérieur disponibles sont affichées, par
 iDEAL prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via iDEAL, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
 
 Le type de transaction **Virement SEPA** est déclenché si vous cliquez sur le bouton **Remboursement**. Le paiement/la facture sera remboursé.
+
+L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
 ***
 

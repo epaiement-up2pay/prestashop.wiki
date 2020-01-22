@@ -23,8 +23,8 @@ Install the following PHP libraries/modules:
 
 1. To download the module, go to [Releases](https://github.com/epaiement-up2pay/prestashop/releases) and download the latest ``creditagricolepaymentgateway.zip`` file.
 
-2. In your PrestaShop admin interface, go to **Modules/Modules & Services:** </br>
-  ![Install_V2_1](img/Credit_Agricole_Installation_v2_1_ed_sp.png) </br>
+2. In your PrestaShop admin interface, go to **Modules/Module Manager.** </br>
+  <!--![Install_V2_1](img/Credit_Agricole_Installation_v2_1_ed_sp.png) </br>-->
 
 3. Click **Upload a Module.** Select the ``creditagricolepaymentgateway.zip`` file you have downloaded and click **Install:** </br>
   [![Install_V2_2](img/thumbs/Credit_Agricole_Installation_v2_2_ed_sp_scal.png)](img/Credit_Agricole_Installation_v2_2_ed_sp.png) </br>

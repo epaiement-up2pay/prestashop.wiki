@@ -1,12 +1,12 @@
 La facture avec garantie de paiement permet aux consommateurs de payer sur facture après réception de la marchandise et garantit que les marchands reçoivent le montant dû (frais moins élevés) de la part du fournisseur de services financiers, même si le consommateur ne règle pas le paiement.
 
 # Configuration Facture avec garantie de paiement par Crédit Agricole
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Sélectionnez l’onglet **Facture avec garantie de paiement par Crédit Agricole** pour ouvrir la page de configuration:
   ![Configuration facture](img/Credit_Agricole_Invoice_configscreen_ed.png) </br>
@@ -53,12 +53,12 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>

@@ -8,12 +8,12 @@ The decision whether a merchant should wait for the payment, or deliver goods/se
 ***
 
 # Payment On Invoice / Payment In Advance Configuration
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-    [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Payment On Invoice / Payment In Advance** tab to open the configuration page:</br>
   ![POI / POA Configuration](img/Credit_Agricole_POI_POA_configscreen_ed.png) </br>
@@ -45,12 +45,12 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 # Supported Post-Processing Operations
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:** </br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
   ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>

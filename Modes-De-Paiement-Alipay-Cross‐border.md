@@ -1,18 +1,19 @@
 Alipay Cross-border est l’un des systèmes de portefeuille électronique les plus utilisés en Chine. Il facilite aux consommateurs chinois le paiement des achats effectués sur les sites partenaires internationaux marchands utilisant Renminbi (RMB). Alipay Cross-border effectue l’échange de devise et le marchand reçoit le paiement dans sa monnaie locale.
 
 # Configuration Alipay Cross-border
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
   
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Sélectionnez l’onglet **Alipay Cross-border** pour ouvrir la page de configuration:
   ![Configuration Alipay Cross-border](img/Credit_Agricole_Alipay_configscreen_ed.png) </br>
 
 ## Action de paiement
-Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Capturer** qui déclenche le type de transaction **débit.**
+Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Achat** qui déclenche le type de transaction **débit.**
+
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
 ## Descripteur
@@ -33,12 +34,12 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -51,6 +52,8 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 Alipay Cross-border prend en charge l’opération de traitement ultérieur **Remboursement.**  
 
 Le type de transaction **Remboursement-débit** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
+
+L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
 ***
 

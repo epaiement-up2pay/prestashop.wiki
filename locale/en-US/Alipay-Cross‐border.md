@@ -1,18 +1,19 @@
 Alipay Cross-border is one of the most popular wallet systems in China. It makes international online shopping easy for Chinese consumers: they can pay using Renminbi (RMB). Alipay Cross-border makes the currency exchange and remits the sum in the currency of the merchant.
 
 # Alipay Cross-border Configuration
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Alipay Cross-border** tab to open the configuration page:
   ![Alipay Cross-border Configuration](img/Credit_Agricole_Alipay_configscreen_ed.png) </br>
 
 ## Payment Action
-Alipay Cross-border payment allows only payment action **Capture,** which triggers the transaction type **debit** for Alipay Cross-border.
+Alipay Cross-border payment allows only payment action **Purchase,** which triggers the transaction type **debit** for Alipay Cross-border.
+
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
 ## Descriptor
@@ -33,12 +34,12 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 # Supported Post-Processing Operations
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-    [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions: </br>
   ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -50,7 +51,9 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 Alipay Cross-border supports the post-processing operation **Refund.**  
 
-**Refund** triggers the transaction type **refund-debit.** The payment/invoice will be refunded.
+**Refund** triggers transaction type **refund-debit.** The payment/invoice will be refunded.
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 ***
 

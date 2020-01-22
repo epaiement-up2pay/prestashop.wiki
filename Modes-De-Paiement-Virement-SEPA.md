@@ -4,12 +4,12 @@ Une configuration correcte du virement SEPA est requise pour pouvoir effectuer l
 
 # Configuration Virement SEPA
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
   
 4. Sélectionnez l’onglet **Virement SEPA** pour ouvrir la page de configuration:
   ![Configuration Virement SEPA](img/Credit_Agricole_SEPA_Credit_Transfer_configscreen_ed.png) </br>
@@ -29,6 +29,8 @@ Les champs suivants sont *obligatoires:*
 # Opérations de traitement ultérieur prises en charge
 
 Le type de transaction **Virement SEPA** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
+
+L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
 ***
 

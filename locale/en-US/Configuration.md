@@ -1,15 +1,15 @@
 ## Configuring a Payment Method
 
 To access the payment-method-specific configuration page,  
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed modules** tab to display the Crédit Agricole PrestaShop Module.
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:** </br>
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 ### Minimum Configuration Options
 * **Enable/Disable:**  
-Click **Yes** to activate this payment method for your consumers.
+Click **YES** to activate this payment method for your consumers.
 If you disable it later on, you can still do post-processing operations for all transactions performed while enabled.
 * **Title:**  
 Name of the payment method as displayed during checkout.
@@ -22,19 +22,35 @@ Enter the **Secret Key** as provided in your Crédit Agricole contract. You rece
  * Get your [test credentials](Testing).
 
 
-### Authorization and Capture
+### Authorization and Purchase
 Two payment actions are generally available:
 
 * **Authorization:** The amount will be authorized only. You need to capture it manually later.
-* **Capture:** The amount will be deposited immediately and automatically.
+* **Purchase:** The amount will be deposited immediately and automatically.
 
 Depending on the payment method, you can execute either:
 
-* **Authorization and Capture**, or
+* **Authorization and Purchase**, or
 * **Authorization** only, or
-* **Capture** only.
+* **Purchase** only.
 
 For further payment-method-specific configuration, go to the respective payment method configuration page.
+
+
+### Automatic Capture
+If this feature is set to **YES,** authorized payments will automatically be captured once the status of their corresponding order changes from **authorized** to **shipped.**
+
+To enable this feature,
+1. Select **Modules/Module Manager.**
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**
+4. Select the **General Settings** tab at the top.
+5. **Enable Automatic Capture:** Click **YES.**
+6. Click **Save.**
+
+**Requirement:** Only **authorized** payments can be captured automatically.
+
+> _In case the payment has already been captured prior to shipping, consumers will not be charged twice once you manually change the order status to **shipped.**_
 
 
 ### Payment Method Logos

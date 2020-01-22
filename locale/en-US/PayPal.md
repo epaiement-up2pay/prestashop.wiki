@@ -1,12 +1,12 @@
 PayPal is a global e-commerce business, processing internet payments and money transfers. It is a wallet payment method that allows consumers to make and receive payments without having to share their financial information.
 
 # PayPal Configuration
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:** </br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **PayPal** tab to open the configuration page:</br>
   ![PayPal Configuration](img/Credit_Agricole_PayPal_configscreen_ed.png) </br>
@@ -17,7 +17,7 @@ PayPal payment can be performed with two different payment actions:
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer, and therefore only reserved. For debit, you have to confirm/capture the amount manually.
 * This payment action triggers the transaction type **authorization** for payment method PayPal.
 
-**2. Capture:** Payments for orders are captured/invoiced automatically.
+**2. Purchase:** Payments for orders are captured/invoiced automatically.
   * This payment action triggers the transaction type **purchase** for payment method PayPal.
 
 ## Shopping Basket
@@ -41,15 +41,14 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 *Note: The additional information includes the descriptor even if the descriptor option is set to* **NO.**
 
-
 # Supported Post-Processing Operations
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:** </br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions: </br>
   ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -70,9 +69,13 @@ Depending on your **Payment Action** settings, there are different post-processi
 
 **3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded.
 
-## Payment Action Capture
+You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
+
+## Payment Action Purchase
 
 **1. Refund:** Triggers transaction type **refund-debit.** The payment/invoice will be refunded.
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 ***
 

@@ -4,12 +4,12 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 
 # SEPA Credit Transfer Configuration
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **SEPA Credit Transfer** tab to open the configuration page:</br>
   ![P24 Configuration](img/Credit_Agricole_SEPA_Credit_Transfer_configscreen_ed.png) </br>
@@ -30,6 +30,8 @@ The following fields are *mandatory:*
 # Supported Post-Processing Operations
 
 **Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded. 
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 ***
 

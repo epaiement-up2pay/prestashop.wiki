@@ -1,12 +1,12 @@
 Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT, SOFORTÜBERWEISUNG) is an online direct payment method provided by Klarna. Sofort uses online banking systems established by banks and acts as an intermediary between an online shop and a consumer's online banking account.
 
 # Sofort. Configuration
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Sofort.** tab to open the configuration page:</br>
 
@@ -14,7 +14,7 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
 
 ## Payment Action
-Sofort transactions allow only payment action **Capture,** which triggers the transaction type **debit** for payment method Sofort.
+Sofort transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method Sofort.
 
 Successful transactions (i.e. payments for orders) are captured/invoiced automatically and do not have to be confirmed manually.
 
@@ -36,12 +36,12 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 # Supported Post-Processing Operations
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
   ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -55,6 +55,8 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
 **Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 ***
 

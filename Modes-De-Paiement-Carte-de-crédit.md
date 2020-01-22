@@ -1,13 +1,14 @@
 La carte de crédit est l’un des modes de paiement les plus fréquemment utilisés dans le monde. Elle permet au consommateur (détenteur de la carte) d’acheter des marchandises et services en utilisant une carte de crédit (virtuelle).
 
 # Configuration Carte de crédit
-1. Sélectionnez **Modules/Modules et services.**
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+1. Sélectionnez **Modules/Module Manager.**
+
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
+
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
 4. Sélectionnez l’onglet **Carte de crédit** pour ouvrir la page de configuration:
-
   [![Configuration Carte de crédit](img/thumbs/Credit_Agricole_CreditCard_configscreen_ed_scal.png)](img/Credit_Agricole_CreditCard_configscreen_ed.png) </br>
 
 ## Plafonds avec et sans 3-D Secure
@@ -25,7 +26,7 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Ca
 **1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
 * Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **autorisation.**
 
-**2. Capture de données:** Définit l’action de paiement sur **Capture de données** pour facturer automatiquement les paiements des commandes.
+**2. Achat:** Définit l’action de paiement sur **Achat** pour facturer automatiquement les paiements des commandes.
 * Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **achat.**
 
 ## Descripteur
@@ -63,7 +64,7 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 Les paiements par carte de crédit avec le module Crédit Agricole prennent en charge les *paiements récurrents,* permettant au consommateur de procéder au règlement sans avoir à saisir de nouveau les données de sa carte de crédit.
 
-### Activer Paiement récurrent
+### Activer paiement récurrent
 
 Si cette option est définie sur **OUI,** le consommateur sera invité à enregistrer les données de sa carte de crédit pour une utilisation ultérieure (paiements récurrents, paiement en un clic).
 
@@ -73,12 +74,12 @@ Si cette option est définie sur **OUI,** le consommateur sera invité à enregi
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
-<!-- insérer la capture d’écran -->
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
+
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -97,8 +98,12 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **3. Remboursement:** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
 
-## Action de paiement: capture de données
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'au capture/remboursement complet du paiement.
+
+## Action de paiement: achat
 **1. Remboursement:** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.
+
+L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
 ***
 

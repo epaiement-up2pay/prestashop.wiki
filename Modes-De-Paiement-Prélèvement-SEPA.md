@@ -4,12 +4,12 @@ Avec le prélèvement SEPA Core, les créanciers peuvent encaisser des paiements
 
 # Configuration Prélèvement SEPA
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Sélectionnez l’onglet **Prélèvement SEPA** pour ouvrir la page de configuration:
   ![Configuration SEPA Direct Debit](img/Credit_Agricole_SEPA_Direct_Debit_configscreen_ed.png) </br>
@@ -24,7 +24,7 @@ Pour obtenir l’identifiant créancier, les démarches à suivre varient selon 
 
 En Allemagne, le marchand doit faire une demande d’identifiant créancier auprès de la Banque fédérale d’Allemagne. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier, consultez ce site: [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
 
-En Autriche, le marchand doit faire une demande d’identifiant créancier auprès de la Banque nationale d’Autriche. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier en Autriche, consultez ce site: [http://www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html).
+En Autriche, le marchand doit faire une demande d’identifiant créancier auprès de la Banque nationale d’Autriche. Pour en savoir plus sur la démarche à suivre pour demander un identifiant créancier en Autriche, consultez ce site: [http://www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
 
 
 ## Action de paiement
@@ -34,8 +34,7 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Pr
 
    * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **autorisation.**
 
-
-**2. Capture de données:** Les paiements des commandes sont capturés/facturés automatiquement.
+**2. Achat:** Les paiements des commandes sont capturés/facturés automatiquement.
 
    * Cette action de paiement du mode de paiement Prélèvement SEPA déclenche le type de transaction **débit.**
 
@@ -66,12 +65,12 @@ Définissez cette option sur **OUI** pour afficher un champ de saisie du code BI
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -96,9 +95,13 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **2. Remboursement:** Déclenche le type de transaction **virement SEPA.** Le paiement/la facture sera remboursé.
 
-## Action de paiement: capture de données
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'au capture/remboursement complet du paiement.
+
+## Action de paiement: achat
 
 **1. Remboursement:** Déclenche le type de transaction **virement SEPA.** Le paiement/la facture sera remboursé.
+
+L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
 Le prélèvement SEPA prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements par prélèvement SEPA, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
 

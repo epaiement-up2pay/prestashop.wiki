@@ -3,19 +3,19 @@ Uninstallation removes all module software components. However, uninstalling doe
 This module follows the standard PrestaShop rules. Create a full backup of your shop ecosystem as a fallback before you uninstall the module.
 
 ## Uninstalling the Module
-1. Navigate to **Modules/Modules & Services.**
+1. Navigate to **Modules/Module Manager.**
 
-3. Click the **Installed Modules** tab: </br>
-  [![Uninstall_1](img/thumbs/Credit_Agricole_Uninstall_1_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_1_ed_sp.png) </br>
+2. Click the **Modules** tab. </br>
+  <!--[![Uninstall_1](img/thumbs/Credit_Agricole_Uninstall_1_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_1_ed_sp.png) </br>-->
 
-2. Delete the module by selecting **Uninstall:** </br>
+3. Delete the module by selecting **Uninstall:** </br>
   [![Uninstall_2](img/thumbs/Credit_Agricole_Uninstall_2_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_2_ed_sp.png) </br>
 
-3. Confirm your selection by clicking **Yes, Uninstall It:** </br>
+4. Confirm your selection by clicking **Yes, Uninstall It:** </br>
   ![Uninstall_3](img/Credit_Agricole_Uninstall_3_ed_sp.png) </br>
 
 
-When the deletion process has been completed, the Crédit Agricole PrestaShop Module will no longer be displayed in the list of **Installed Modules.**
+When the deletion process has been completed, the Crédit Agricole PrestaShop Module will no longer be displayed in the **Modules** list.
 
 *Post-processing operations are no longer possible after deletion.*
 

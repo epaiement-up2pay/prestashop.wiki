@@ -3,11 +3,11 @@ Masterpass est un service de portefeuille numérique gratuit. Les données de pa
 Le portefeuille Masterpass fonctionne avec les principales cartes de crédit, de débit et cartes prépayées, comme Mastercard, Maestro, Diners Club International, Discover, Visa et American Express.
 
 # Configuration Masterpass
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
   
 4. Sélectionnez l’onglet **Masterpass** pour ouvrir la page de configuration:
   ![Configuration Masterpass](img/Credit_Agricole_Masterpass_configscreen_ed.png) </br>
@@ -18,7 +18,7 @@ Deux actions de paiement différentes sont possibles avec le mode de paiement Ma
 **1. Autorisation:** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
 * Cette action de paiement du mode de paiement Masterpass déclenche le type de transaction **autorisation.**
 
-**2. Capture de données:** Les paiements des commandes sont capturés/facturés automatiquement.
+**2. Achat:** Les paiements des commandes sont capturés/facturés automatiquement.
 * Cette action de paiement du mode de paiement Masterpass déclenche le type de transaction **achat.**
 
 ## Descripteur
@@ -53,11 +53,11 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 # Opérations de traitement ultérieur prises en charge
 
-1. Sélectionnez **Modules/Modules et services.**
+1. Sélectionnez **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules installés** pour afficher le module PrestaShop Crédit Agricole.
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement:**
-  [![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)
+2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
   
 4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -77,8 +77,12 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **3. Remboursement:** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
 
-## Action de paiement: capture de données
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'au capture/remboursement complet du paiement.
+
+## Action de paiement: achat
 **1. Remboursement:** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.
+
+L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
 ***
  

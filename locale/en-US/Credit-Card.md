@@ -1,11 +1,11 @@
 Credit Card is one of the most popular payment methods worldwide. It allows the consumer (aka cardholder) to buy goods and services using a (virtual) credit card.
 
 # Credit Card Configuration
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:** </br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Credit Card** tab to open the configuration page: </br>
 
@@ -27,7 +27,7 @@ Credit Card payment can be performed using two different payment actions:
 **1. Authorization:** Payments for orders are not captured/invoiced but only authorized by the consumer, and therefore only reserved. For debit, you have to confirm/capture the amount manually.
 * This payment action triggers the transaction type **authorization** for payment method Credit Card.
 
-**2. Capture:** Set payment action to **Capture** to invoice payments of orders automatically.
+**2. Purchase:** Set payment action to **Purchase** to invoice payments of orders automatically.
 * This payment action triggers the transaction type **purchase** for payment method Credit Card.
 
 
@@ -77,12 +77,12 @@ If this feature is set to **YES,** consumers will be asked to save their credit 
 
 # Supported Post-Processing Operations
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
   ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -102,8 +102,12 @@ Depending on your **Payment Action** settings, there are different post-processi
 
 **3. Refund:** Triggers transaction type **refund-capture.** The payment/invoice will be refunded.
 
-## Payment Action Capture
+You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
+
+## Payment Action Purchase
 **1. Refund:** Triggers transaction type **refund-purchase.** The payment/invoice will be refunded.
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 ***
 

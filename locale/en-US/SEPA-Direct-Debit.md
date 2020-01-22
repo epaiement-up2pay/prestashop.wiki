@@ -3,12 +3,12 @@ With SEPA Direct Debit Core, creditors may collect payments in EUR both domestic
 *On this page SEPA Direct Debit always refers to SEPA Direct Debit Core.*  
 
 # SEPA Direct Debit Configuration
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **SEPA Direct Debit** tab to open the configuration page:</br>
   ![SEPA Direct Debit Configuration](img/Credit_Agricole_SEPA_Direct_Debit_configscreen_ed.png) </br>
@@ -23,7 +23,7 @@ This strongly depends on the local rules and regulations. Depending on the count
 
 A German merchant needs to apply for a Creditor ID at the Bundesbank Deutschland. To learn more about how to apply for a Creditor ID, please refer to [http://www.bundesbank.de](https://www.bundesbank.de/en/tasks/payment-systems/sepa/creditor-identifier).
 
-An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [http://www.oenb.at](https://www.oenb.at/Statistik/Meldewesen/Meldebestimmungen/Stammdaten/Creditor-ID.html).
+An Austrian merchant needs to apply for a Creditor ID at the Österreichische Nationalbank. To learn more about how to apply for a Creditor ID in Austria, refer to [http://www.oenb.at](https://www.oenb.at/meldewesen/meldebestimmungen/stammdaten/creditor-id.html).
 
 
 ## Payment Action
@@ -33,7 +33,7 @@ SEPA Direct Debit payment can be performed with two different payment actions:
 
    * This payment action triggers the transaction type **authorization** for payment method SEPA Direct Debit.
 
-**2. Capture:** Payments for orders are captured/invoiced automatically.
+**2. Purchase:** Payments for orders are captured/invoiced automatically.
 
    * This payment action triggers the transaction type **debit** for payment method SEPA Direct Debit.
 
@@ -64,12 +64,12 @@ Set this feature to **YES** to display an input field for the consumer's BIC dur
 
 # Supported Post-Processing Operations
 
-1. Select **Modules/Modules & Services.**
+1. Select **Modules/Module Manager.**
 
-2. Click the **Installed Modules** tab to display the Crédit Agricole PrestaShop Module.
+2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings:**</br>
-  [![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
 4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
   ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
@@ -90,13 +90,17 @@ Depending on your **Payment Action** settings, there are different post-processi
 
 ## Payment Action Authorization
 
-**1. Capture:** Triggers transaction type **depit.** The payment will be captured/invoiced and the corresponding order in PrestaShop order management will be updated to status **Processing.**
+**1. Capture:** Triggers transaction type **debit.** The payment will be captured/invoiced and the corresponding order in PrestaShop order management will be updated to status **Processing.**
 
 **2. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded.
 
-## Payment Action Capture
+You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
+
+## Payment Action Purchase
 
 **1. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+
+You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 
 SEPA Direct Debit supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for SEPA Direct Debit, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
