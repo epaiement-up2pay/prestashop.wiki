@@ -77,7 +77,7 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **3. Remboursement:** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
 
-L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'au capture/remboursement complet du paiement.
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'à la capture complète ou le remboursement total du paiement.
 
 ## Action de paiement: achat
 **1. Remboursement:** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.

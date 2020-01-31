@@ -95,7 +95,7 @@ En fonction de vos paramètres **Action de paiement,** il existe différentes op
 
 **2. Remboursement:** Déclenche le type de transaction **virement SEPA.** Le paiement/la facture sera remboursé.
 
-L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'au capture/remboursement complet du paiement.
+L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'à la capture complète ou le remboursement total du paiement.
 
 ## Action de paiement: achat
 

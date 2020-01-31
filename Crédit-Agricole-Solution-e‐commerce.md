@@ -7,6 +7,8 @@ Il existe différentes solutions e-commerce permettant aux clients d'acheter dir
 * L'installer dans votre solution e-commerce.
 * Le configurer en fonction de vos besoins.
 
+Certaines solutions e-commerce font référence à ces extensions e-commerce comme « module », « plug-in », « module complémentaire », « cartouche », « appli » ou comme « intégration ».
+
 Les extensions de boutique Crédit Agricole sont constamment mises à jour et améliorées pour qu'elles soient compatibles avec la version actuelle des solutions e-commerce et vous offrent tous les modes de paiement disponibles dans nos solutions de paiement Crédit Agricole.
 
 Pour toute question concernant nos extensions, veuillez contacter notre [équipe support](Données-de-contact).
