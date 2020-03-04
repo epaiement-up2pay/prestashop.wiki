@@ -73,9 +73,9 @@ Si cette option est définie sur **OUI,** le consommateur sera invité à enregi
 
 ## Indicateur de défi
 
-Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte de crédit à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard.html#CreditCard_PSD2_SCA).
+Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte de crédit à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
-> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
+> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
 
 Options disponibles :
 

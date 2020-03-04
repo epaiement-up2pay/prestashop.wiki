@@ -28,9 +28,10 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 | Visa | 4012000300001003 | 01/2023 | 003 | wirecard |
 
 > Des informations supplémentaires et d’identification de test:
-> - [Informations d’identification de test](https://doc.wirecard.com/CreditCard.html#CreditCard_TestCredentials)
-> - [Cartes de crédit de test sans 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_Non3D_Process)
-> - [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CreditCard.html#API_CC_TestCards_3D)
+> - [Informations d’identification de test](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
+> - [Cartes de crédit de test sans 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
+> - [Cartes de crédit de test avec 3D Secure](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
+<!-- - [Cartes de crédit de test avec 3D Secure 2](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)-->
 
 ### Test du mode de paiement Alipay Cross-border
 
@@ -38,25 +39,25 @@ Elles concernent les identifications de test de l’environnement de chaque mode
 | --- | --- | --- |
 | alipaytest20091<span></span>@gmail.com | 111111 | 111111 |
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/API_AlipayCrossBorder.html#AlipayCrossBorder_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/AlipayCrossBorder_Main.html#AlipayCrossBorder_TestCredentials).
 
 ### Test du mode de paiement Facture avec garantie de paiement par Crédit-Agricole
 
 Saisissez votre date de naissance (âge minimum: 18).
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/GuaranteedInvoice.html#GuaranteedInvoice_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/GuaranteedInvoice_Main.html#GuaranteedInvoice_TestCredentials).
 
 ### Test du mode de paiement iDEAL
 
 Sélectionnez une banque et confirmez la transaction. Aucune autre entrée n’est requise.
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/iDEAL.html#iDEAL_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/iDEAL_Main.html#iDEAL_TestCredentials).
 
 ### Test des modes de paiement Paiement sur facture/Paiement à l’avance
 
 Aucune autre entrée n’est requise.
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/API_POIPIA.html#POIPIA_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/POIPIA_Main.html#POIPIA_TestCredentials).
 
 ### Test du mode de paiement PayPal
 
@@ -64,13 +65,13 @@ Aucune autre entrée n’est requise.
 | --- | --- | --- |
 | WD PayPal TEST | paypal.buyer2<span></span>@wirecard.com | Wirecardbuyer |
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/API_PaymentMethods_PayPal.html#PayPal_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/PayPal_Main.html#PayPal_TestCredentials).
 
 ### Test du mode de paiement Przelewy24
 
 Aucune autre entrée n’est requise.
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/Przelewy24.html#Przelewy24_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/Przelewy24_Main.html#Przelewy24_TestCredentials).
 
 ### Test du mode de paiement prélèvement SEPA
 
@@ -78,7 +79,7 @@ Aucune autre entrée n’est requise.
 | --- | --- |
 | Jane Doe | DE42512308000000060004 |
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/SEPA.html#SEPADirectDebit_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/SEPADirectDebit_Rest.html#SEPADirectDebit_TestCredentials).
 
 ### Test du mode de paiement Sofort.
 
@@ -86,4 +87,4 @@ Aucune autre entrée n’est requise.
 | --- | --- | --- | -- | -- | -- |
 | Sélectionnez une option disponible | Banque de démonstration | N’importe quel texte (4 caractères au moins) | N’importe quel texte (4 caractères au moins) | Sélectionnez une option disponible | N’importe quel texte (4 caractères au moins) |
 
-> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/Sofort.html#Sofort_TestCredentials).
+> Des informations supplémentaires et d’identification de test sont disponibles [ici](https://doc.wirecard.com/Sofort_Main.html#Sofort_TestCredentials).
