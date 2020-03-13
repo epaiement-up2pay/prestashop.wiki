@@ -1,21 +1,21 @@
 You can test each payment method for free. This page provides you with the necessary test credentials.
 
 ## Authentication Test Credentials
+
 The Crédit Agricole PrestaShop Module is preconfigured with test data for
 
 * Crédit Agricole Server Address (URL)
-    * For testing: `https://api-test.wirecard.com`
-    * _For going live, use a production endpoint, e.g. `https://api.wirecard.com`_
+    * For testing: `https://api-test.secure.epaiement-up2pay.fr/`
+    * _For going live, use a production endpoint, e.g. `https://api.secure.epaiement-up2pay.fr/`_
 * For Credit Card: Crédit Agricole Payment Page v2 Address (URL WPP v2)
-    * For testing: `https://wpp-test.wirecard.com`
-    * _For going live, use a production endpoint, e.g. `https://wpp.wirecard.com`_
+    * For testing: `https://page-test.secure.epaiement-up2pay.fr/`
+    * _For going live, use a production endpoint, e.g. `https://page.secure.epaiement-up2pay.fr/`_
 * Username
 * Password
 * Merchant Account ID (MAID)
 * Secret Key
 
 After the installation process has been completed, these test credentials are automatically available in the corresponding fields on the [payment-method-specific configuration page](Configuration).
-
 
 ## Further Test Credentials
 
@@ -28,10 +28,10 @@ These are the test credentials for the respective payment method environment:
 | Visa | 4012000300001003 | 01/2023 | 003 | wirecard |
 
 > For additional information and test credentials, see
-> - [Credit Card Test Credentials](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
-> - [Non-3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
-> - [3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
-<!-- - [3D Secure 2 Test Credit Cards](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)-->
+- [Credit Card Test Credentials](https://doc.wirecard.com/CC_Main.html#CreditCard_TestCredentials)
+- [Non-3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_Non3D_Process)
+- [3D Secure Test Credit Cards](https://doc.wirecard.com/CC_Main.html#API_CC_TestCards_3D)
+- [3D Secure 2 Test Credit Cards](https://doc.wirecard.com/CC_Main.html#CreditCard_3DS2_TestCards)
 
 ### Testing Alipay Cross-border Payments
 
@@ -41,7 +41,7 @@ These are the test credentials for the respective payment method environment:
 
 > For additional information and test credentials, see [Alipay Cross-border Test Credentials](https://doc.wirecard.com/AlipayCrossBorder_Main.html#AlipayCrossBorder_TestCredentials).
 
-### Testing Guaranteed Invoice by Crédit-Agricole Payments
+### Testing Guaranteed Invoice by Crédit Agricole Payments
 
 Enter a date of birth (Minimum age: 18).
 
