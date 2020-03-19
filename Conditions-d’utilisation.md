@@ -1,6 +1,6 @@
 Le module proposé est fournie gratuitement par Crédit Agricole (abrégé en Crédit Agricole) et ne fait pas explicitement partie de la gamme de produits et services de Crédit Agricole.
 
-Il a été testé et est entièrement fonctionnel en configuration standard (à l'état de livraison) de la solution e-commerce correspondante. Il est définie selon les termes de la Licence Publique Générale GNU Version 3 (GPLv3) et vous pouvez l'utiliser, le développer et le transmettre à des tiers selon les mêmes termes.
+Il a été testé et est entièrement fonctionnel en configuration standard (à l'état de livraison) de la solution e-commerce correspondante. Il est définie selon les termes de la licence MIT et vous pouvez l'utiliser, le développer et le transmettre à des tiers selon les mêmes termes.
 
 Cependant, Crédit Agricole ne donne aucune garantie et n'assume aucune responsabilité pour les erreurs résultant de l'utilisation dans une configuration de solution e-commerce améliorée et personnalisée. L'utilisation du module dans une configuration améliorée et personnalisée est à vos propres risques et l'utilisateur doit effectuer une phase de test complète.
 

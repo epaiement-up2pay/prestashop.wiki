@@ -1,6 +1,6 @@
 The module offered is provided free of charge by Crédit Agricole and is explicitly not part of the Crédit Agricole range of products and services.
 
-It has been tested and approved for full functionality in the standard configuration (status on delivery) of the corresponding shop system. It is under General Public License Version 3 (GPLv3) and can be used, developed and passed on to third parties under the same terms.
+It has been tested and approved for full functionality in the standard configuration (status on delivery) of the corresponding shop system. It is under MIT License and can be used, developed and passed on to third parties under the same terms.
 
 However, Crédit Agricole does not provide any guarantee or accept any liability for any errors occurring when used in an enhanced, customized shop system configuration. Operation in an enhanced, customized configuration is at your own risk and requires a comprehensive test phase by the user of the module.
 
