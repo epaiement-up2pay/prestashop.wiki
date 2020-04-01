@@ -29,7 +29,6 @@ The Crédit Agricole PrestaShop Module supports the following payment methods:
 - [Alipay Cross-border](Alipay-Cross‐border)
 - [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
 - [iDEAL](iDEAL)
-- [Masterpass](Masterpass)
 - [Payment On Invoice / Payment In Advance](Payment-On-Invoice-and-Payment-In-Advance)
 - [PayPal](PayPal)
 - [Przelewy24](Przelewy24)
@@ -39,7 +38,7 @@ The Crédit Agricole PrestaShop Module supports the following payment methods:
 
 You can test all listed payment methods for free.
 
-> _For real-life transactions you may only use those payment methods you have purchased and which have been enabled by Crédit Agricole. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._ 
+> _For real-life transactions you may only use those payment methods you have purchased and which have been enabled by Crédit Agricole. If you would like to offer additional payment methods within your online shop, please contact our [sales teams](Contact-Information)._
 
 ## Supported Languages
 
