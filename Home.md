@@ -8,8 +8,8 @@
 
 ---
 
-Quelles sont les extensions de boutique Crédit Agricole? Pour en savoir plus, consultez notre page [Informations générales](Crédit-Agricole-Solution-e‐commerce).  
-Toutes les extensions de boutique Crédit Agricole sont gratuites; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).
+Quelles sont les extensions de boutique Crédit Agricole ? Pour en savoir plus, consultez notre page [Informations générales](Crédit-Agricole-Solution-e‐commerce).  
+Toutes les extensions de boutique Crédit Agricole sont gratuites ; assurez-vous d’avoir accepté les [Conditions d’utilisation de Crédit Agricole](Conditions-d’utilisation) et les [Mentions légales](Mentions-légales).
 
 <!--Start Exclusion--><!--Stop Exclusion-->
 
@@ -23,13 +23,13 @@ Si vous avez besoin d’aide, contactez gratuitement l’[équipe support Crédi
 
 ## Modes de paiement acceptés
 
-Le module PrestaShop Crédit Agricole prend en charge les modes de paiement suivants:
+Le module PrestaShop Crédit Agricole prend en charge les modes de paiement suivants :
 
-- [Carte de crédit](Modes-De-Paiement-Carte-de-crédit)
+- [Carte](Modes-De-Paiement-Carte)
 - [Alipay Cross-border](Modes-De-Paiement-Alipay-Cross‐border)
 - [Facture avec garantie de paiement par Crédit Agricole](Modes-De-Paiement-Facture-avec-garantie-de-paiement-par-Crédit-Agricole)
 - [iDEAL](Modes-De-Paiement-iDEAL)
-- [Paiement sur facture / Paiement anticipé](Modes-De-Paiement-Paiement-sur-facture-et-Paiement-anticipé)
+- [Paiement sur facture / Paiement à l’avance](Modes-De-Paiement-Paiement-sur-facture-et-Paiement-à-l’avance)
 - [PayPal](Modes-De-Paiement-PayPal)
 - [Przelewy24](Modes-De-Paiement-Przelewy24)
 - [Virement SEPA](Modes-De-Paiement-Virement-SEPA)
@@ -54,4 +54,4 @@ Tous les modes de paiement listés peuvent être testés gratuitement.
 
 ## Modes de paiement supplémentaires
 
-Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com). Souhaitez-vous apporter votre contribution? Envoyez-nous directement ici une pull-request sur GitHub et nous vous contacterons.
+Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com). Souhaitez-vous apporter votre contribution ? Envoyez-nous directement ici une pull-request sur GitHub et nous vous contacterons.

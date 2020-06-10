@@ -14,7 +14,7 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 ## Payment Action
 Guaranteed Invoice by Crédit Agricole transactions allow only payment action **Authorization,** which triggers the transaction type **authorization** for payment method Guaranteed Invoice by Crédit Agricole.
 
-Once the order is ready, the transaction can be **captured,** after which the payment will take place and the order can be shipped to the consumer.
+Once the order is ready, the transaction can be captured, after which the payment will take place and the order can be shipped to the consumer.
 
 ## Additional Features
 ### Allowed Shipping Countries

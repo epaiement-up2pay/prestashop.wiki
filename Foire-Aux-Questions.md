@@ -19,7 +19,7 @@ PrestaShop prend en charge les opérations **Annuler,** **Capturer** et **Rembou
 
 ### Quel type de transaction est déclenché par une opération de traitement ultérieur spécifique ?
 
-Cela dépend également du mode de paiement et de l’état de transaction. Pour une description détaillée, veuillez consulter la page de configuration du mode de paiement respective (par ex. [Configuration de Carte de Crédit](Modes-De-Paiement-Carte-de-crédit#Opérations-de-traitement-ultérieur-prises-en-charge)).
+Cela dépend également du mode de paiement et de l’état de transaction. Pour une description détaillée, veuillez consulter la page de configuration du mode de paiement respective (par ex. [Configuration de Carte](Modes-De-Paiement-Carte-de-crédit#Opérations-de-traitement-ultérieur-prises-en-charge)).
 
 ## Que signifient les états de transaction **ouvert**/**fermé** dans le tableau des transactions Crédit Agricole ?
 

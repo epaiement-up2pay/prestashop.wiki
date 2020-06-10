@@ -1,6 +1,6 @@
-La carte de crédit est l’un des modes de paiement les plus fréquemment utilisés dans le monde. Elle permet au consommateur (détenteur de la carte) d’acheter des marchandises et services en utilisant une carte de crédit (virtuelle).
+Le paiement par carte est l’un des modes de paiement les plus fréquemment utilisés dans le monde. Il permet au consommateur (détenteur de la carte) d’acheter des marchandises et services en utilisant une carte (virtuelle).
 
-# Configuration Carte de crédit
+# Configuration Carte
 1. Sélectionnez **Modules/Module Manager.**
 
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
@@ -8,11 +8,11 @@ La carte de crédit est l’un des modes de paiement les plus fréquemment utili
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Carte de crédit** pour ouvrir la page de configuration :
-  [![Configuration Carte de crédit](img/thumbs/Credit_Agricole_CreditCard_configscreen_ed_scal.png)](img/Credit_Agricole_CreditCard_configscreen_ed.png) </br>
+4. Sélectionnez l’onglet **Carte** pour ouvrir la page de configuration :
+  [![Configuration Carte](img/thumbs/Credit_Agricole_CreditCard_configscreen_ed_scal.png)](img/Credit_Agricole_CreditCard_configscreen_ed.png) </br>
 
-## Plafonds avec et sans 3-D Secure
-En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3-D Secure.
+## Plafonds avec et sans 3D Secure
+En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3D Secure.
 
 Les paramètres des valeurs plafond définies ici doivent correspondre aux valeurs plafond définies dans votre contrat acquéreur. Les paramètres du contrat d’acquisition ne peuvent pas être annulés par les paramètres de l’extension.
 
@@ -20,16 +20,16 @@ Les six exemples ci-après vous aident à définir les plafonds en fonction de l
 [![Paramètres de configuration](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png) </br>
 
 ## Action de paiement
-Deux actions de paiement différentes sont possibles avec le mode de paiement Carte de crédit :  
+Deux actions de paiement différentes sont possibles avec le mode de paiement Carte :  
 
 **1. Autorisation :** Les paiements des commandes ne sont pas capturés/facturés mais seulement autorisés par le consommateur, donc réservés uniquement. Pour les transactions de débit, vous devez confirmer/capturer le montant manuellement.
-* Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **autorisation.**
+* Cette action de paiement du mode de paiement Carte déclenche le type de transaction **Autorisation.**
 
 **2. Achat :** Définit l’action de paiement sur **Achat** pour facturer automatiquement les paiements des commandes.
-* Cette action de paiement du mode de paiement Carte de crédit déclenche le type de transaction **achat.**
+* Cette action de paiement du mode de paiement Carte déclenche le type de transaction **Achat.**
 
 ## Descripteur
-Le descripteur est le texte décrivant une commande sur le relevé bancaire du consommateur émis par sa compagnie de cartes de crédit. Il fournit des informations sur le consommateur en reliant un achat dans votre boutique à un débit spécifique sur le compte du consommateur.
+Le descripteur est le texte décrivant une commande sur le relevé bancaire du consommateur émis par sa compagnie de cartes. Il fournit des informations sur le consommateur en reliant un achat dans votre boutique à un débit spécifique sur le compte du consommateur.
 
 * Si le descripteur est défini sur **NON,** l’émetteur/acquéreur génère une entrée par défaut pour chaque achat.
 
@@ -61,30 +61,30 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 ## Paiement en un clic
 
-Les paiements par carte de crédit avec le module Crédit Agricole prennent en charge les *paiements récurrents,* permettant au consommateur de procéder au règlement sans avoir à saisir de nouveau les données de sa carte de crédit.
+Les paiements par carte avec le module Crédit Agricole prennent en charge les *paiements récurrents,* permettant au consommateur de procéder au règlement sans avoir à saisir de nouveau les données de sa carte.
 
 ### Activer paiement récurrent
 
-Si cette option est définie sur **OUI,** le consommateur sera invité à enregistrer les données de sa carte de crédit pour une utilisation ultérieure (paiements récurrents, paiement en un clic).
+Si cette option est définie sur **OUI,** le consommateur sera invité à enregistrer les données de sa carte pour une utilisation ultérieure (paiements récurrents, paiement en un clic).
 
-**Le paiement par carte de crédit** figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte de crédit ne doivent pas être modifiées et peuvent être supprimées à tout moment :
+**Carte** figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte ne doivent pas être modifiées et peuvent être supprimées à tout moment :
 
 ![Paiement en un clic](img/Credit_Agricole_CreditCard_oneclick_ed_sp.png) </br>
 
 ## Indicateur de défi
 
-Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte de crédit à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
+Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
 > _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
 
 Options disponibles :
 
 * **Pas de préférence** (par défaut).
-* **Aucun défi demandé :** Sélectionnez cette option si vous ne voulez pas demander une SCA pour chaque transaction par carte de crédit. Si cette option est sélectionnée, il peut y avoir un taux de change plus élevé mais également une augmentation du risque de fraude.
+* **Aucun défi demandé :** Sélectionnez cette option si vous ne voulez pas demander une SCA pour chaque transaction par carte. Si cette option est sélectionnée, il peut y avoir un taux de change plus élevé mais également une augmentation du risque de fraude.
 
   > _Aucun transfert de responsabilité n’a lieu._
 
-* **Défi demandé :** Sélectionnez cette option pour demander une SCA pour chaque transaction par carte de crédit. Si cette option est sélectionnée, cela peut réduire la fraude mais également entraîner un taux de change plus faible.
+* **Défi demandé :** Sélectionnez cette option pour demander une SCA pour chaque transaction par carte. Si cette option est sélectionnée, cela peut réduire la fraude mais également entraîner un taux de change plus faible.
 
 # Opérations de traitement ultérieur prises en charge
 
@@ -95,7 +95,7 @@ Options disponibles :
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
     [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
@@ -103,19 +103,19 @@ Options disponibles :
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
   [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_CreditCard_authorization_postpro_1_ed_scal.png)](img/Credit_Agricole_CreditCard_authorization_postpro_1_ed.png) </br>
 
-En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur par carte de crédit :
+En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur par carte :
 
-## Action de paiement : autorisation  
-**1. Annuler :** Déclenche le type de transaction **annulation-autorisation.** Le paiement sera annulé.
+## Action de paiement : Autorisation  
+**1. Annuler :** Déclenche le type de transaction **Annulation autorisation.** Le paiement sera annulé.
 
-**2. Capture de données :** Déclenche le type de transaction **capture de données-autorisation.** Le paiement sera capturé/facturé.
+**2. Capture :** Déclenche le type de transaction **Autorisation de capture.** Le paiement sera capturé/facturé.
 
-**3. Remboursement :** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
+**3. Remboursement :** Déclenche le type de transaction **Capture du remboursement.** Le paiement/la facture sera remboursé.
 
 L'option **Capture partielle/Remboursement partiel** est également disponible. Il est possible de faire une **Capture partielle/Remboursement partiel** jusqu'à la capture complète ou le remboursement total du paiement.
 
-## Action de paiement : achat
-**1. Remboursement :** Déclenche le type de transaction **remboursement-achat.** Le paiement/la facture sera remboursé.
+## Action de paiement : Achat
+**1. Remboursement :** Déclenche le type de transaction **Remboursement achat.** Le paiement/la facture sera remboursé.
 
 L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 

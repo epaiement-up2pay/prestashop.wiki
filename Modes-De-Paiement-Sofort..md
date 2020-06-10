@@ -9,11 +9,11 @@ Sofort (appelé également Pay Now., Transfert bancaire en ligne., précédemmen
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
   
-4. Sélectionnez l’onglet **Sofort.** pour ouvrir la page de configuration:
+4. Sélectionnez l’onglet **Sofort.** pour ouvrir la page de configuration :
   ![Configuration Sofort.](img/Credit_Agricole_Sofort_configscreen_ed.png) </br>
 
 ## Action de paiement
-Les transactions par Sofort n’admettent que l’option **Achat** et la transaction **débit** est déclenchée avec le mode de paiement Sofort.
+Les transactions par Sofort n’admettent que l’option **Achat** et la transaction **Débit** est déclenchée avec le mode de paiement Sofort.
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
@@ -26,8 +26,8 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
 * Pour modifier le descripteur, utilisez ``create_descriptor`` dans le fichier ``creditagricolepaymentgateway/helper/AdditionalInformation.php``.
 
-  * Caractères autorisés: ``voyelles infléchies``, ``0-9``,``a-z``,``A-Z``,`` ``, ``+``, ``,``, ``-``, ``.``
-  * Longueur max.: 27 caractères
+  * Caractères autorisés : ``voyelles infléchies``, ``0-9``,``a-z``,``A-Z``,`` ``, ``+``, ``,``, ``-``, ``.``
+  * Longueur max. : 27 caractères
 
 ## Envoyer des informations supplémentaires
 
@@ -42,18 +42,18 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
   
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
     [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png)
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.:
+Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
   [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Sofort_postpro_ed_scal.png)](img/Credit_Agricole_Sofort_postpro_ed.png)
 
-Sofort prend en charge l’opération de traitement ultérieur **Remboursement** par Virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via Sofort, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
+Sofort prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via Sofort, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
 
-Le type de transaction **Virement SEPA** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
+Le type de transaction **Crédit** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
 
 L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 

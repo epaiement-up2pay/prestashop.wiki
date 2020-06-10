@@ -52,7 +52,7 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 

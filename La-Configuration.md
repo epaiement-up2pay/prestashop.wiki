@@ -15,8 +15,8 @@ Si le statut est défini par la suite sur désactivé, vous pouvez toujours effe
 Désignation du mode de paiement affiché durant la finalisation de la commande.
 * **Identifiant de compte marchand (MAID) :**  
 Entrez le **MAID** indiqué dans votre contrat Crédit Agricole. Vous recevez un **MAID** unique pour chaque mode de paiement.
-* **Secret Key :**  
-Entrez la **Secret Key** indiquée dans votre contrat Crédit Agricole. Vous recevez une **Secret Key** unique pour chaque mode de paiement.
+* **Clé de cryptage (Secret Key) :**  
+Entrez la **clé de cryptage** indiquée dans votre contrat Crédit Agricole. Vous recevez une **clé de cryptage** unique pour chaque mode de paiement.
 * **Informations d’identification (nom d’utilisateur, mot de passe)** pour la connexion au serveur Crédit Agricole (passerelle de paiement Crédit Agricole).
 * Vous recevrez vos identifiants après avoir conclu un contrat avec Crédit Agricole pour l’[activation](Activation).
 * Recevoir vos [informations d’identification de test](Test).

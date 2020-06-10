@@ -8,13 +8,13 @@ La facture avec garantie de paiement permet aux consommateurs de payer sur factu
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
-4. Sélectionnez l’onglet **Facture avec garantie de paiement par Crédit Agricole** pour ouvrir la page de configuration:
+4. Sélectionnez l’onglet **Facture avec garantie de paiement par Crédit Agricole** pour ouvrir la page de configuration :
   ![Configuration facture](img/Credit_Agricole_Invoice_configscreen_ed.png) </br>
 
 ## Action de paiement
-Les transactions avec le mode de paiement Facture avec garantie de paiement par Crédit Agricole ne permettent que l’action de paiement **Autorisation** qui déclenche le type de transaction **autorisation** du mode de paiement Facture avec garantie de paiement par Crédit Agricole.
+Les transactions avec le mode de paiement Facture avec garantie de paiement par Crédit Agricole ne permettent que l’action de paiement **Autorisation** qui déclenche le type de transaction **Autorisation** du mode de paiement Facture avec garantie de paiement par Crédit Agricole.
 
-Dès que la commande est prête, la transaction peut être **capturée,** la demande de paiement étant confirmée, la commande peut être expédiée au consommateur.
+Dès que la commande est prête, la transaction peut être capturée, la demande de paiement étant confirmée, la commande peut être expédiée au consommateur.
 
 ## Spécifications supplémentaires
 
@@ -42,14 +42,14 @@ Sélectionnez le montant plafond selon votre contrat Crédit Agricole.
 ## Descripteur
 Le descripteur est le texte décrivant une commande sur le relevé bancaire du consommateur émis par sa banque. Il fournit des informations sur le consommateur en reliant un achat dans votre boutique à un débit spécifique sur le compte du consommateur.
 
-La réponse à chaque demande d’autorisation renvoie une chaîne spécifique (un code alphanumérique commençant par DG) dans le champ **Descripteur.** Le descripteur doit être imprimé sur tous les documents de facturation et sauvegardé par la boutique (le consommateur doit l’indiquer lorsqu’il effectue des virements bancaires; «Référence de paiement»).
+La réponse à chaque demande d’autorisation renvoie une chaîne spécifique (un code alphanumérique commençant par DG) dans le champ **Descripteur.** Le descripteur doit être imprimé sur tous les documents de facturation et sauvegardé par la boutique (le consommateur doit l’indiquer lorsqu’il effectue des virements bancaires ; « Référence de paiement »).
 
 Ceci s’applique même si le descripteur est défini sur **OUI** (activé) ou sur **NON** (désactivé).
 
 ## Envoyer des informations supplémentaires
 Si cette option est définie sur **OUI,** des données supplémentaires seront envoyées pour la prévention de la fraude. Ces renseignements complémentaires incluent l’adresse de facturation/livraison, le panier de commande et le descripteur.
 
-*Remarque: Les informations supplémentaires comprennent le descripteur même si ce dernier est défini sur* **NON.**
+*Remarque : Les informations supplémentaires comprennent le descripteur même si ce dernier est défini sur* **NON.**
 
 # Opérations de traitement ultérieur prises en charge
 
@@ -60,22 +60,22 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
     [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.:
+Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
   [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_GuaranteedInvoice_postpro_1_ed_scal.png)](img/Credit_Agricole_GuaranteedInvoice_postpro_1_ed.png) </br>
 
-Si le statut est défini sur autorisé, les opérations de traitement ultérieur suivantes sont possibles:
+Si le statut est défini sur autorisé, les opérations de traitement ultérieur suivantes sont possibles :
 
-**1. Annuler:** Déclenche le type de transaction **annulation-autorisation.** Le paiement sera annulé.
+**1. Annuler :** Déclenche le type de transaction **Annulation autorisation.** Le paiement sera annulé.
 
-**2. Capture de données:** Déclenche le type de transaction **capture de données-autorisation.** Le paiement sera capturé/facturé.
+**2. Capture :** Déclenche le type de transaction **Autorisation de capture.** Le paiement sera capturé/facturé.
 
-**3. Remboursement:** Déclenche le type de transaction **remboursement-capture de données.** Le paiement/la facture sera remboursé.
+**3. Remboursement :** Déclenche le type de transaction **Capture du remboursement.** Le paiement/la facture sera remboursé.
 
 ***
 

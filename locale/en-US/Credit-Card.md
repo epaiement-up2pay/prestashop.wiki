@@ -11,8 +11,8 @@ Credit Card is one of the most popular payment methods worldwide. It allows the 
 
   [![CreditCard Configuration](img/thumbs/Credit_Agricole_CreditCard_configscreen_ed_scal.png)](img/Credit_Agricole_CreditCard_configscreen_ed.png) </br>
 
-## Non 3-D Secure and 3-D Secure Limits
-Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the module allows configuring Non 3-D Secure and 3-D Secure limits.
+## Non 3D Secure and 3D Secure Limits
+Depending on the order value, you might consider reducing payment risks and keeping the payment process simple. Therefore, the module allows configuring Non 3D Secure and 3D Secure limits.
 
 The limit settings here need to match the limit settings defined in your acquirer contract. Acquiring contract settings may not be overruled by module settings.
 

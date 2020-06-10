@@ -29,7 +29,7 @@ The following fields are *mandatory:*
 
 # Supported Post-Processing Operations
 
-**Refund** triggers transaction type **sepacredit.** The payment/invoice will be refunded. 
+**Refund** triggers transaction type **credit.** The payment/invoice will be refunded. 
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 

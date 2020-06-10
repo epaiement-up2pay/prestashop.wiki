@@ -92,13 +92,13 @@ Depending on your **Payment Action** settings, there are different post-processi
 
 **1. Capture:** Triggers transaction type **debit.** The payment will be captured/invoiced and the corresponding order in PrestaShop order management will be updated to status **Processing.**
 
-**2. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+**2. Refund:** Triggers transaction type **credit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Capture/Refund.** Partial **Capture/Refund** is possible until the payment has been captured/refunded in full.
 
 ## Payment Action Purchase
 
-**1. Refund:** Triggers transaction type **sepacredit.** The payment/invoice will be refunded.
+**1. Refund:** Triggers transaction type **credit.** The payment/invoice will be refunded.
 
 You also have the option of partial **Refund.** Partial **Refund** is possible until the payment has been refunded in full.
 

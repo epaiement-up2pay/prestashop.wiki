@@ -4,7 +4,7 @@ Avec le mode de paiement Paiement sur facture, le paiement est effectué à la r
 ## Paiement à l’avance
 Avec le mode de paiement Paiement à l’avance, le consommateur passe une commande et règle le paiement après avoir reçu les données de paiement du marchand (IBAN/BIC, date d’échéance). Lorsque la transaction est terminée, le marchand livre les marchandises ou services. L’achat est déjà soldé à la livraison.
 ***
-Qu’un marchand décide d’attendre le paiement ou livre immédiatement les marchandises/services dépend de la logique du mode de paiement du marchand. Cela ne joue aucun rôle dans le système Crédit Agricole; la logique de traitement des paiements est identique dans les deux cas.
+Qu’un marchand décide d’attendre le paiement ou livre immédiatement les marchandises/services dépend de la logique du mode de paiement du marchand. Cela ne joue aucun rôle dans le système Crédit Agricole ; la logique de traitement des paiements est identique dans les deux cas.
 ***
 
 # Configuration Paiement sur facture / Paiement à l’avance
@@ -15,7 +15,7 @@ Qu’un marchand décide d’attendre le paiement ou livre immédiatement les ma
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
-4. Sélectionnez l’onglet **Paiement sur facture / Paiement à l’avance** pour ouvrir la page de configuration:
+4. Sélectionnez l’onglet **Paiement sur facture / Paiement à l’avance** pour ouvrir la page de configuration :
   ![Configuration Paiement sur facture / Paiement à l’avance](img/Credit_Agricole_POI_POA_configscreen_ed.png) </br>
 
 Définissez le champ **Paiement** sur
@@ -23,7 +23,7 @@ Définissez le champ **Paiement** sur
 * Paiement à l’avance.
 
 ## Action de paiement
-Les transactions avec le mode de paiement Paiement sur facture / Paiement à l’avance ne permettent que l’action de paiement **Autorisation** qui déclenche le type de transaction **autorisation** du mode de paiement Paiement sur facture / Paiement à l’avance.  
+Les transactions avec le mode de paiement Paiement sur facture / Paiement à l’avance ne permettent que l’action de paiement **Autorisation** qui déclenche le type de transaction **Autorisation** du mode de paiement Paiement sur facture / Paiement à l’avance.  
 
 Les transactions réussies (p. ex. les paiements de commandes) ne sont pas encore confirmées, mais le consommateur reçoit une facture contenant la référence de transaction et les coordonnées bancaires du marchand. Dès que le consommateur a transféré avec succès le montant dû, la transaction sera capturée.
 
@@ -52,18 +52,18 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
     [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.:
+Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
   [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/old/thumbs/Credit_Agricole_poipia-transaction-details_scal.png)](img/old/Credit_Agricole_poipia-transaction-details.png) </br>
 
 Les modes de paiement Paiement sur facture / Paiement à l’avance prennent en charge l’opération de traitement ultérieur **Annuler.**
 
-**Annuler:** Déclenche le type de transaction **annulation-autorisation.** Le paiement sera annulé.
+**Annuler :** Déclenche le type de transaction **Annulation autorisation.** Le paiement sera annulé.
 
 ***
 

@@ -8,11 +8,11 @@ Alipay Cross-border est l’un des systèmes de portefeuille électronique les p
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
-4. Sélectionnez l’onglet **Alipay Cross-border** pour ouvrir la page de configuration:
+4. Sélectionnez l’onglet **Alipay Cross-border** pour ouvrir la page de configuration :
   ![Configuration Alipay Cross-border](img/Credit_Agricole_Alipay_configscreen_ed.png) </br>
 
 ## Action de paiement
-Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Achat** qui déclenche le type de transaction **débit.**
+Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Achat** qui déclenche le type de transaction **Débit.**
 
 Les transactions réussies (par ex. les paiements de commandes) sont capturées/facturées automatiquement et ne doivent pas être confirmées manuellement.
 
@@ -30,7 +30,7 @@ Activez cette option pour envoyer le descripteur à chaque demande/réponse.
 ## Envoyer des informations supplémentaires
 Si cette option est définie sur **OUI,** des données supplémentaires seront envoyées pour la prévention de la fraude. Ces renseignements complémentaires incluent l’adresse de facturation/livraison, le panier de commande et le descripteur.
 
-*Remarque: Les informations supplémentaires comprennent le descripteur même si ce dernier est défini sur* **NON.**
+*Remarque : Les informations supplémentaires comprennent le descripteur même si ce dernier est défini sur* **NON.**
 
 # Opérations de traitement ultérieur prises en charge
 
@@ -41,17 +41,17 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement**) pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies:
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
   ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
   
     [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
 
-5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex.:
+5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
   [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Alipay_postpro_1_ed_scal.png)](img/Credit_Agricole_Alipay_postpro_1_ed.png) </br>
 
 Alipay Cross-border prend en charge l’opération de traitement ultérieur **Remboursement.**  
 
-Le type de transaction **Remboursement-débit** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
+Le type de transaction **Remboursement de débit** est déclenché si vous cliquez sur le bouton **Remboursement.** Le paiement/la facture sera remboursé.
 
 L'option **Remboursement partiel** est également disponible. Il est possible de faire un **Remboursement partiel** jusqu'au remboursement complet du paiement.
 
