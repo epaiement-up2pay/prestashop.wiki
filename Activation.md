@@ -5,9 +5,9 @@ Un contrat d’acceptation avec Crédit Agricole doit être conclu avant que vos
 
 ---
 
-Ouvrez la [page de configuration du mode de paiement sélectionné](La-Configuration) :
+Ouvrez la [page de configuration du mode de paiement sélectionné](La-Configuration) :<br/>
 
-![Configuration activation](img/Credit_Agricole_GoingLive_ed.png) </br>
+![Configuration activation](img/Credit_Agricole_GoingLive_ed.png) <br/>
 
 * Entrez l’**identifiant de compte marchand (MAID)** indiqué dans votre contrat Crédit Agricole.
 * Entrez la **clé de cryptage (Secret Key)** indiquée dans votre contrat Crédit Agricole.

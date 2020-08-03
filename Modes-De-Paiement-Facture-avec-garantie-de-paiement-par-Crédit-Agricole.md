@@ -6,10 +6,10 @@ La facture avec garantie de paiement permet aux consommateurs de payer sur factu
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Sélectionnez l’onglet **Facture avec garantie de paiement par Crédit Agricole** pour ouvrir la page de configuration :
-  ![Configuration facture](img/Credit_Agricole_Invoice_configscreen_ed.png) </br>
+4. Sélectionnez l’onglet **Facture avec garantie de paiement par Crédit Agricole** pour ouvrir la page de configuration :<br/>
+  ![Configuration facture](img/Credit_Agricole_Invoice_configscreen_ed.png) <br/>
 
 ## Action de paiement
 Les transactions avec le mode de paiement Facture avec garantie de paiement par Crédit Agricole ne permettent que l’action de paiement **Autorisation** qui déclenche le type de transaction **Autorisation** du mode de paiement Facture avec garantie de paiement par Crédit Agricole.
@@ -19,23 +19,23 @@ Dès que la commande est prête, la transaction peut être capturée, la demande
 ## Spécifications supplémentaires
 
 ### Pays d’expédition autorisés
-Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que si le pays d’expédition fait partie des pays déterminés dans ce menu. Appuyez sur Ctrl et cliquez sur un pays pour le sélectionner/désélectionner. **Allemagne (DE) et Autriche (AT)** sont définis par défaut comme pays d’expédition autorisés, mais il est possible de modifier ce paramètre dans la liste des pays disponibles dans la solution e-commerce. </br>
+Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que si le pays d’expédition fait partie des pays déterminés dans ce menu. Appuyez sur Ctrl et cliquez sur un pays pour le sélectionner/désélectionner. **Allemagne (DE) et Autriche (AT)** sont définis par défaut comme pays d’expédition autorisés, mais il est possible de modifier ce paramètre dans la liste des pays disponibles dans la solution e-commerce. <br/>
 Sélectionnez les pays d’expédition autorisés selon votre contrat Crédit Agricole.
 
 ### Pays de facturation acceptés
-Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que si le pays de facturation fait partie des pays déterminés dans ce menu. Appuyez sur Ctrl et cliquez sur un pays pour le sélectionner/désélectionner. **Allemagne (DE) et Autriche (AT)** sont définis par défaut comme pays de facturation acceptés, mais il est possible de modifier ce paramètre dans la liste des pays disponibles dans la solution e-commerce. </br>
+Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que si le pays de facturation fait partie des pays déterminés dans ce menu. Appuyez sur Ctrl et cliquez sur un pays pour le sélectionner/désélectionner. **Allemagne (DE) et Autriche (AT)** sont définis par défaut comme pays de facturation acceptés, mais il est possible de modifier ce paramètre dans la liste des pays disponibles dans la solution e-commerce. <br/>
 Sélectionnez les pays de facturation acceptés selon votre contrat Crédit Agricole.
 
 ### Devises acceptées
-Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que si sa devise fait partie des devises déterminées dans ce menu. Appuyez sur Ctrl et cliquez sur une devise pour la sélectionner/désélectionner. </br>
+Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que si sa devise fait partie des devises déterminées dans ce menu. Appuyez sur Ctrl et cliquez sur une devise pour la sélectionner/désélectionner. <br/>
 Sélectionnez les devises acceptées selon votre contrat Crédit Agricole.
 
 ### Montant plancher
-Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que le montant total de la commande est supérieur à la valeur minimale fixée ici. </br>
+Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que le montant total de la commande est supérieur à la valeur minimale fixée ici. <br/>
 Sélectionnez le montant plancher selon votre contrat Crédit Agricole.
 
 ### Montant plafond
-Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que le montant total de la commande est inférieur à la valeur maximale fixée ici. </br>
+Durant la finalisation de la commande, le consommateur ne peut sélectionner le mode de paiement Facture avec garantie de paiement par Crédit Agricole que le montant total de la commande est inférieur à la valeur maximale fixée ici. <br/>
 Sélectionnez le montant plafond selon votre contrat Crédit Agricole.
 
 
@@ -60,14 +60,14 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
-  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :<br/>
+  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
-  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_GuaranteedInvoice_postpro_1_ed_scal.png)](img/Credit_Agricole_GuaranteedInvoice_postpro_1_ed.png) </br>
+Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
+  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_GuaranteedInvoice_postpro_1_ed_scal.png)](img/Credit_Agricole_GuaranteedInvoice_postpro_1_ed.png) <br/>
 
 Si le statut est défini sur autorisé, les opérations de traitement ultérieur suivantes sont possibles :
 

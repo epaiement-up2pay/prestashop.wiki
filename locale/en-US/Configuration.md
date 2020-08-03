@@ -4,8 +4,8 @@ To access the payment-method-specific configuration page,
 1. Select **Modules/Module Manager.**
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** <br/>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
 ### Minimum Configuration Options
 * **Enable/Disable:**  

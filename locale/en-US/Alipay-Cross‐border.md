@@ -5,11 +5,11 @@ Alipay Cross-border is one of the most popular wallet systems in China. It makes
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Alipay Cross-border** tab to open the configuration page:
-  ![Alipay Cross-border Configuration](img/Credit_Agricole_Alipay_configscreen_ed.png) </br>
+4. Select the **Alipay Cross-border** tab to open the configuration page:<br/>
+  ![Alipay Cross-border Configuration](img/Credit_Agricole_Alipay_configscreen_ed.png) <br/>
 
 ## Payment Action
 Alipay Cross-border payment allows only payment action **Purchase,** which triggers the transaction type **debit** for Alipay Cross-border.
@@ -22,7 +22,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 * If the descriptor is set to **NO,** the issuer/acquirer generates a default entry for each purchase.
 
 * If the descriptor is set to **YES,** the default descriptor text consists of the first 9 characters of the shop name and the order number.
-  
+
   * To modify the descriptor, use the method ``createDescriptor`` in the file ``creditagricolepaymentgateway/helper/AdditionalInformation.php``.
 
 Enable this feature to send the descriptor with each request/response.
@@ -38,16 +38,16 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions: </br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:<br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
-5. Click on a transaction or click the **View** button to open the transaction detail view.</br> It shows all available post-processing operations, e.g.:</br>
-    [![Transactiondetails](img/thumbs/Credit_Agricole_Alipay_postpro_1_ed_scal.png)](img/Credit_Agricole_Alipay_postpro_1_ed.png) </br>
+5. Click on a transaction or click the **View** button to open the transaction detail view.<br/> It shows all available post-processing operations, e.g.:<br/>
+    [![Transactiondetails](img/thumbs/Credit_Agricole_Alipay_postpro_1_ed_scal.png)](img/Credit_Agricole_Alipay_postpro_1_ed.png) <br/>
 
 Alipay Cross-border supports the post-processing operation **Refund.**  
 

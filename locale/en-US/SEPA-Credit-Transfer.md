@@ -8,11 +8,11 @@ SEPA Credit Transfer needs to be set up correctly in order for you to be able to
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **SEPA Credit Transfer** tab to open the configuration page:</br>
-  ![P24 Configuration](img/Credit_Agricole_SEPA_Credit_Transfer_configscreen_ed.png) </br>
+4. Select the **SEPA Credit Transfer** tab to open the configuration page:<br/>
+  ![P24 Configuration](img/Credit_Agricole_SEPA_Credit_Transfer_configscreen_ed.png) <br/>
 
 
 SEPA Credit Transfer is used to carry out a refund for the payment methods [iDEAL](iDEAL), [SEPA Direct Debit](SEPA-Direct-Debit), and [Sofort](Sofort.), i.e. to return funds to the consumer if delivered goods are faulty or do not meet consumers' expectations.

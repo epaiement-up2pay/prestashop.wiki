@@ -52,6 +52,12 @@ Tous les modes de paiement listés peuvent être testés gratuitement.
 - Coréen
 - Polonais
 
+## Intégration de Crédit Agricole Payment Page v2
+
+Le module PrestaShop Crédit Agricole permet une parfaite intégration avec [Crédit Agricole Payment Page v2](https://doc.wirecard.com/PaymentPageSolutions.html#PPv2).
+
+Crédit Agricole Payment Page v2 est une solution de paiement en ligne qui associe une interface utilisateur hautement personnalisable et un traitement efficace des paiements. Elle vous permet de modifier l’aspect et la convivialité de votre page de paiement, ce qui améliore l’expérience utilisateur pour vos consommateurs.
+
 ## Modes de paiement supplémentaires
 
 Ajoutez d’autres modes de paiement avec le [Paiement SDK PHP Crédit Agricole](https://github.com/wirecard/paymentSDK-php) ou notre [REST API Crédit Agricole](https://doc.wirecard.com). Souhaitez-vous apporter votre contribution ? Envoyez-nous directement ici une pull-request sur GitHub et nous vous contacterons.

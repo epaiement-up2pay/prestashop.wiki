@@ -8,8 +8,8 @@ Le paiement par carte est l’un des modes de paiement les plus fréquemment uti
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Carte** pour ouvrir la page de configuration :
-  [![Configuration Carte](img/thumbs/Credit_Agricole_CreditCard_configscreen_ed_scal.png)](img/Credit_Agricole_CreditCard_configscreen_ed.png) </br>
+4. Sélectionnez l’onglet **Carte** pour ouvrir la page de configuration :<br/>
+  [![Configuration Carte](img/thumbs/Credit_Agricole_CreditCard_configscreen_ed_scal.png)](img/Credit_Agricole_CreditCard_configscreen_ed.png) <br/>
 
 ## Plafonds avec et sans 3D Secure
 En fonction de la valeur de la commande, vous devrez envisager de réduire les risques de non-paiement et simplifier le processus de paiement. Par conséquent, l’extension permet de configurer des plafonds avec et sans 3D Secure.
@@ -17,7 +17,7 @@ En fonction de la valeur de la commande, vous devrez envisager de réduire les r
 Les paramètres des valeurs plafond définies ici doivent correspondre aux valeurs plafond définies dans votre contrat acquéreur. Les paramètres du contrat d’acquisition ne peuvent pas être annulés par les paramètres de l’extension.
 
 Les six exemples ci-après vous aident à définir les plafonds en fonction de la valeur de la <br/> commande : <br/>
-[![Paramètres de configuration](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png) </br>
+[![Paramètres de configuration](img/thumbs/Credit_Agricole_Creditcard_3D_Secure_new_700px.png)](img/Credit_Agricole_Creditcard_3D_Secure_new.png) <br/>
 
 ## Action de paiement
 Deux actions de paiement différentes sont possibles avec le mode de paiement Carte :  
@@ -37,7 +37,7 @@ Le descripteur est le texte décrivant une commande sur le relevé bancaire du c
 
   **Données et structure :**
 
-  * Le nom du marchand ainsi que son emplacement s’affichent généralement sur le relevé bancaire du titulaire de la carte (données statiques). Ces champs, ou du moins une partie, sont utilisés pour afficher les données dynamiques sur le relevé du titulaire de la carte. </br>
+  * Le nom du marchand ainsi que son emplacement s’affichent généralement sur le relevé bancaire du titulaire de la carte (données statiques). Ces champs, ou du moins une partie, sont utilisés pour afficher les données dynamiques sur le relevé du titulaire de la carte. <br/>
   Outre ces données statiques, vous pouvez ajouter des renseignements sur les transactions pour une référence plus précise de vos ventes. Vous pouvez utiliser par exemple un numéro de facture, un numéro de réservation ou un identifiant de transaction. Ces données vous (marchand) sont généralement transmises. Étant donné que le champ a une longueur fixe, plus le nom du marchand est long, plus le nombre de caractères prévu pour les données dynamiques est plus petit, p. ex. :
 
     * VISA : Désignation : 25 caractères, emplacement : 13 caractères
@@ -67,15 +67,15 @@ Les paiements par carte avec le module Crédit Agricole prennent en charge les *
 
 Si cette option est définie sur **OUI,** le consommateur sera invité à enregistrer les données de sa carte pour une utilisation ultérieure (paiements récurrents, paiement en un clic).
 
-**Carte** figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte ne doivent pas être modifiées et peuvent être supprimées à tout moment :
+**Carte** figurera dans la liste des modes de paiement disponibles lorsque le consommateur procédera au règlement la prochaine fois. Les données de la carte ne doivent pas être modifiées et peuvent être supprimées à tout moment :<br/>
 
-![Paiement en un clic](img/Credit_Agricole_CreditCard_oneclick_ed_sp.png) </br>
+![Paiement en un clic](img/Credit_Agricole_CreditCard_oneclick_ed_sp.png) <br/>
 
 ## Indicateur de défi
 
 Utilisez cette fonction pour définir votre préférence concernant la soumission ou non de chaque transaction par carte à une [authentification forte du client (SCA)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2_SCA).
 
-> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
+> _La [**D**irective sur les **S**ervices de **P**aiement 2 (DSP 2)](https://doc.wirecard.com/CreditCard_3DS2.html#CreditCard_PSD2) a pour but de réduire la fraude dans le secteur européen de l’e-commerce. Elle rend la SCA obligatoire pour les paiements en ligne initiés par le consommateur._
 
 Options disponibles :
 
@@ -95,13 +95,13 @@ Options disponibles :
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
-  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :<br/>
+  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
-5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
-  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_CreditCard_authorization_postpro_1_ed_scal.png)](img/Credit_Agricole_CreditCard_authorization_postpro_1_ed.png) </br>
+5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
+  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_CreditCard_authorization_postpro_1_ed_scal.png)](img/Credit_Agricole_CreditCard_authorization_postpro_1_ed.png) <br/>
 
 En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur par carte :
 

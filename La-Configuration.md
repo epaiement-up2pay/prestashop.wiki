@@ -4,8 +4,8 @@ Pour accéder à la page de configuration d’un mode de paiement spécifique,
 1. Sélectionnez **Modules/Module Manager.**
 
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.** </br>
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.** <br/>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
 ### Options de configuration minimale
 * **Activer/Désactiver :**  

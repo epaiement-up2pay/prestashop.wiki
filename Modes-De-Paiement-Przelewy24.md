@@ -8,10 +8,10 @@ Les consommateurs peuvent effectuer des achats en ligne et payer par transfert d
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
-  
-4. Sélectionnez l’onglet **Przelewy24** pour ouvrir la page de configuration :
-  ![Configuration Przelewy24](img/Credit_Agricole_P24_configscreen_ed.png) </br>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+
+4. Sélectionnez l’onglet **Przelewy24** pour ouvrir la page de configuration :<br/>
+  ![Configuration Przelewy24](img/Credit_Agricole_P24_configscreen_ed.png) <br/>
 
 ## Action de paiement
 
@@ -45,14 +45,14 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
-  
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
-  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
-    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :<br/>
+  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
+
+    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur possibles sont affichées, par ex. :
+Toutes les opérations de traitement ultérieur possibles sont affichées, par ex. :<br/>
   [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_P24_postpro_ed_scal.png)](img/Credit_Agricole_P24_postpro_ed.png)
 
 Przelewy24 prend en charge l’opération de traitement ultérieur **Remboursement.**

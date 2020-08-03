@@ -6,10 +6,10 @@ PayPal est un service mondial de paiement en ligne qui traite les paiements en l
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
-  
-4. Sélectionnez l’onglet **PayPal** pour ouvrir la page de configuration :
-  ![Configuration PayPal](img/Credit_Agricole_PayPal_configscreen_ed.png) </br>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+
+4. Sélectionnez l’onglet **PayPal** pour ouvrir la page de configuration :<br/>
+  ![Configuration PayPal](img/Credit_Agricole_PayPal_configscreen_ed.png) <br/>
 
 ## Action de paiement
 Deux actions de paiement différentes sont possibles avec le mode de paiement PayPal :
@@ -49,15 +49,15 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
-  
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
-  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
 
-    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
+  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
+
+    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur possibles sont affichées, par ex. :
-  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PayPal_postpro_ed_scal.png)](img/Credit_Agricole_PayPal_postpro_ed.png) </br>
+Toutes les opérations de traitement ultérieur possibles sont affichées, par ex. :<br/>
+  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PayPal_postpro_ed_scal.png)](img/Credit_Agricole_PayPal_postpro_ed.png) <br/>
 
 En fonction de vos paramètres **Action de paiement,** il existe différentes options pour les opérations de traitement ultérieur PayPal :
 

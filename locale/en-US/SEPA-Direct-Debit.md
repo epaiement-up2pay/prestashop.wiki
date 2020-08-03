@@ -7,11 +7,11 @@ With SEPA Direct Debit Core, creditors may collect payments in EUR both domestic
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **SEPA Direct Debit** tab to open the configuration page:</br>
-  ![SEPA Direct Debit Configuration](img/Credit_Agricole_SEPA_Direct_Debit_configscreen_ed.png) </br>
+4. Select the **SEPA Direct Debit** tab to open the configuration page:<br/>
+  ![SEPA Direct Debit Configuration](img/Credit_Agricole_SEPA_Direct_Debit_configscreen_ed.png) <br/>
 
 ## Creditor ID
 
@@ -68,17 +68,17 @@ Set this feature to **YES** to display an input field for the consumer's BIC dur
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:<br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
-    It shows all available post-processing operations, e.g.:</br>
-    [![Transactiondetails](img/old/thumbs/Credit_Agricole_sepa-transaction-details_scal.png)](img/old/Credit_Agricole_sepa-transaction-details.png) </br>
+    It shows all available post-processing operations, e.g.:<br/>
+    [![Transactiondetails](img/old/thumbs/Credit_Agricole_sepa-transaction-details_scal.png)](img/old/Credit_Agricole_sepa-transaction-details.png) <br/>
 
 SEPA Direct Debit requires some time to confirm a transaction. *Transactions are only visible in the transaction table if they have been confirmed as successful.*
 

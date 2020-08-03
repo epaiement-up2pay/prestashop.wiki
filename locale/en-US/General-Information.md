@@ -16,7 +16,7 @@ All Crédit Agricole Shop Extensions are free of charge; please be sure to agree
 ## Free Trial
 
 Test the Crédit Agricole PrestaShop Module now - *no costs, no charges, no contract, no commitment.*  
-The module is pre-configured with test data, so just install it and get started.  
+The module is preconfigured with test data, so just install it and get started.  
 If you need any help, contact [Crédit Agricole Support](Contact-Information) for free.
 
 <!--Start Exclusion--><!--Stop Exclusion-->
@@ -25,7 +25,7 @@ If you need any help, contact [Crédit Agricole Support](Contact-Information) fo
 
 The Crédit Agricole PrestaShop Module supports the following payment methods:
 
-- [Credit Card](Credit-Card)
+- [Card Payments](Card-Payments)
 - [Alipay Cross-border](Alipay-Cross‐border)
 - [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
 - [iDEAL](iDEAL)
@@ -60,5 +60,5 @@ Crédit Agricole Payment Page v2 is an online checkout solution which combines a
 
 ## Additional Payment Methods
 
-Add more payment methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).</br>
+Add more payment methods with the [Crédit Agricole PHP Payment SDK](https://github.com/wirecard/paymentSDK-php) or our [Crédit Agricole REST API](https://doc.wirecard.com).<br/>
 Want to contribute? Send us a pull-request right here on GitHub and we will get in touch with you.  

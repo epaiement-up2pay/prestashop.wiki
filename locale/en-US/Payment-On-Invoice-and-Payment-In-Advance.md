@@ -12,11 +12,11 @@ The decision whether a merchant should wait for the payment, or deliver goods/se
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Payment On Invoice / Payment In Advance** tab to open the configuration page:</br>
-  ![POI / POA Configuration](img/Credit_Agricole_POI_POA_configscreen_ed.png) </br>
+4. Select the **Payment On Invoice / Payment In Advance** tab to open the configuration page:<br/>
+  ![POI / POA Configuration](img/Credit_Agricole_POI_POA_configscreen_ed.png) <br/>
 
   Set the **Payment**  field to either
   * Payment On Invoice, or
@@ -49,17 +49,17 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** </br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.** <br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:<br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
-    It shows all available post-processing operations, e.g.:
-    [![Crédit Agricole Payment Gateway Transactiondetails](img/old/thumbs/Credit_Agricole_poipia-transaction-details_scal.png)](img/old/Credit_Agricole_poipia-transaction-details.png) </br>
+    It shows all available post-processing operations, e.g.:<br/>
+    [![Crédit Agricole Payment Gateway Transactiondetails](img/old/thumbs/Credit_Agricole_poipia-transaction-details_scal.png)](img/old/Credit_Agricole_poipia-transaction-details.png) <br/>
 
 Payment On Invoice / Payment In Advance supports the post-processing operation **Cancel.**
 

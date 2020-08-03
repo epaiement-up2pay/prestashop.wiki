@@ -7,7 +7,7 @@
 * [General Information](General-Information)
 * [Installation](Installation)
 * [Configuration](Configuration)
-  * [Credit Card](Credit-Card)
+  * [Card Payments](Card-Payments)
   * [Alipay Cross-border](Alipay-Cross‐border)
   * [Guaranteed Invoice by Crédit Agricole](Guaranteed-Invoice-by-Crédit-Agricole)
   * [iDEAL](iDEAL)

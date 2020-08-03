@@ -5,14 +5,14 @@ This module follows the standard PrestaShop rules. Create a full backup of your 
 ## Uninstalling the Module
 1. Navigate to **Modules/Module Manager.**
 
-2. Click the **Modules** tab. </br>
-  <!--[![Uninstall_1](img/thumbs/Credit_Agricole_Uninstall_1_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_1_ed_sp.png) </br>-->
+2. Click the **Modules** tab. <br/>
+  <!--[![Uninstall_1](img/thumbs/Credit_Agricole_Uninstall_1_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_1_ed_sp.png) <br/>-->
 
-3. Delete the module by selecting **Uninstall:** </br>
-  [![Uninstall_2](img/thumbs/Credit_Agricole_Uninstall_2_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_2_ed_sp.png) </br>
+3. Delete the module by selecting **Uninstall:** <br/>
+  [![Uninstall_2](img/thumbs/Credit_Agricole_Uninstall_2_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_2_ed_sp.png) <br/>
 
-4. Confirm your selection by clicking **Yes, Uninstall It:** </br>
-  ![Uninstall_3](img/Credit_Agricole_Uninstall_3_ed_sp.png) </br>
+4. Confirm your selection by clicking **Yes, Uninstall It:** <br/>
+  ![Uninstall_3](img/Credit_Agricole_Uninstall_3_ed_sp.png) <br/>
 
 
 When the deletion process has been completed, the Crédit Agricole PrestaShop Module will no longer be displayed in the **Modules** list.

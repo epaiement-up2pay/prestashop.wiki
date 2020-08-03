@@ -6,10 +6,10 @@ iDEAL est le mode de paiement de ventes en ligne le plus répandu aux Pays-Bas. 
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
-  
-4. Sélectionnez l’onglet **iDEAL** pour ouvrir la page de configuration :
-  ![Configuration iDEAL](img/Credit_Agricole_iDEAL_configscreen_ed.png) </br>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+
+4. Sélectionnez l’onglet **iDEAL** pour ouvrir la page de configuration :<br/>
+  ![Configuration iDEAL](img/Credit_Agricole_iDEAL_configscreen_ed.png) <br/>
 
 ## Action de paiement
 Le paiement avec le mode de paiement iDEAL n’admet que l’option **Achat** et la transaction **Débit** est déclenchée avec le mode de paiement iDEAL.
@@ -42,14 +42,14 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
-  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :<br/>
+  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction.  
-Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
-  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_ideal_postpro_ed_scal.png)](img/Credit_Agricole_ideal_postpro_ed.png) </br>
+Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
+  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_ideal_postpro_ed_scal.png)](img/Credit_Agricole_ideal_postpro_ed.png) <br/>
 
 iDEAL prend en charge l’opération de traitement ultérieur **Remboursement** par virement SEPA. Pour en savoir davantage sur l’activation et la configuration des remboursements via iDEAL, reportez-vous à la page [Virement SEPA](Modes-De-Paiement-Virement-SEPA).
 

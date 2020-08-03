@@ -5,12 +5,11 @@ Sofort (also known as Pay Now., Online Bank Transfer., formerly known as SOFORT,
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/><!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Sofort.** tab to open the configuration page:</br>
+4. Select the **Sofort.** tab to open the configuration page:<br/>
 
-  ![Sofort. Configuration](img/Credit_Agricole_Sofort_configscreen_ed.png) </br>
+  ![Sofort. Configuration](img/Credit_Agricole_Sofort_configscreen_ed.png) <br/>
 
 
 ## Payment Action
@@ -40,17 +39,17 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:<br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
-    It shows all available post-processing operations, e.g.: </br>
-    [![Transactiondetails](img/thumbs/Credit_Agricole_Sofort_postpro_ed_scal.png)](img/Credit_Agricole_Sofort_postpro_ed.png) </br>
+    It shows all available post-processing operations, e.g.: <br/>
+    [![Transactiondetails](img/thumbs/Credit_Agricole_Sofort_postpro_ed_scal.png)](img/Credit_Agricole_Sofort_postpro_ed.png) <br/>
 
 Sofort supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for Sofort, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 

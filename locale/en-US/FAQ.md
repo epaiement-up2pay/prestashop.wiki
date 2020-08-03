@@ -19,7 +19,7 @@ PrestaShop supports **Cancel,** **Capture** and **Refund.**
 
 ### Which transaction type is triggered by a specific post-processing operation?
 
-This also depends on the payment method and transaction state. For a detailed description, please refer to the respective payment method configuration page (e.g. [Credit Card Configuration](Credit-Card#Supported-Post-Processing-Operations)).
+This also depends on the payment method and transaction state. For a detailed description, please refer to the respective payment method configuration page (e.g. [Card Payments Configuration](Credit-Card#Supported-Post-Processing-Operations)).
 
 ## What do the transaction states **open**/**closed** in the Crédit Agricole Transactions table mean?
 

@@ -9,10 +9,10 @@ Une configuration correcte du virement SEPA est requise pour pouvoir effectuer l
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
 
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
-  
-4. Sélectionnez l’onglet **Virement SEPA** pour ouvrir la page de configuration :
-  ![Configuration Virement SEPA](img/Credit_Agricole_SEPA_Credit_Transfer_configscreen_ed.png) </br>
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+
+4. Sélectionnez l’onglet **Virement SEPA** pour ouvrir la page de configuration :<br/>
+  ![Configuration Virement SEPA](img/Credit_Agricole_SEPA_Credit_Transfer_configscreen_ed.png) <br/>
 
 Le virement SEPA est utilisé pour effectuer un remboursement avec les modes de paiement [iDEAL](Modes-De-Paiement-iDEAL), [Prélèvement SEPA](Modes-De-Paiement-Prélèvement-SEPA) et [Sofort](Modes-De-Paiement-Sofort.), par ex. pour rembourser le client si les articles livrés sont défectueux ou ne répondent pas aux attentes du client.
 

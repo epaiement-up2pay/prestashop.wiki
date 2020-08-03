@@ -7,11 +7,11 @@ Consumers can make online purchases using direct transfers from their bank accou
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Przelewy24** tab to open the configuration page:</br>
-  ![P24 Configuration](img/Credit_Agricole_P24_configscreen_ed.png) </br>
+4. Select the **Przelewy24** tab to open the configuration page:<br/>
+  ![P24 Configuration](img/Credit_Agricole_P24_configscreen_ed.png) <br/>
 
 ## Payment Action
 
@@ -24,7 +24,7 @@ The descriptor is the text representing an order on the consumer's bank statemen
 
 * If the descriptor is set to **NO,** the consumer's bank generates a default entry for each purchase.
 
-* If the descriptor is set to **YES,** the default descriptor text consists of the first 9 characters of the shop name and the order number. </br>
+* If the descriptor is set to **YES,** the default descriptor text consists of the first 9 characters of the shop name and the order number. <br/>
 To modify the descriptor, use the method ``createDescriptor`` in the file ``creditagricolepaymentgateway/helper/AdditionalInformation.php``.
 
   * Allowed characters: ``umlaut``, ``0-9``,``a-z``,``A-Z``, `` ``, ``+``, ``,``, ``-``, ``.``
@@ -44,18 +44,18 @@ If this feature is set to **YES,** additional data will be sent for the purposes
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:<br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
-    It shows all possible post-processing operations, e.g.:</br>
+    It shows all possible post-processing operations, e.g.:<br/>
     [![Configure](img/thumbs/Credit_Agricole_P24_postpro_ed_scal.png)](img/Credit_Agricole_P24_postpro_ed.png)
-    </br>
+    <br/>
 
 Przelewy24 supports the post-processing operation **Refund.**
 

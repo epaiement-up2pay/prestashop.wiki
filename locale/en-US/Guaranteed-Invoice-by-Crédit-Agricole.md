@@ -6,9 +6,9 @@ Guaranteed Invoice lets consumers pay by invoice after receipt of goods and guar
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
 3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
-4. Select the **Guaranteed Invoice by Crédit Agricole** tab to open the configuration page:
-  ![Guaranteed Invoice by Crédit Agricole Configuration](img/Credit_Agricole_Invoice_configscreen_ed.png) </br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+4. Select the **Guaranteed Invoice by Crédit Agricole** tab to open the configuration page:<br/>
+  ![Guaranteed Invoice by Crédit Agricole Configuration](img/Credit_Agricole_Invoice_configscreen_ed.png) <br/>
 
 
 ## Payment Action
@@ -18,23 +18,23 @@ Once the order is ready, the transaction can be captured, after which the paymen
 
 ## Additional Features
 ### Allowed Shipping Countries
-During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system. </br>
+During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their shipping country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed shipping countries, but this can be changed to all available countries in the shop system. <br/>
 Select the allowed shipping countries according to your Crédit Agricole contract.
 
 ### Allowed Billing Countries
-During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system. </br>
+During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their billing country is one of the countries determined in this menu. CTRL-click a country to select/deselect it. By default, **Germany (DE) & Austria (AT)** are set as allowed billing countries, but this can be changed to all available countries in the shop system. <br/>
 Select the allowed billing countries according to your Crédit Agricole contract.
 
 ### Allowed Currencies
-During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it. </br>
+During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if their currency is one of the currencies determined in this menu. CTRL-click a currency to select/deselect it. <br/>
 Select the allowed currencies according to your Crédit Agricole contract.
 
 ### Minimum Amount
-During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if the total order amount is higher than the minimum value set here. </br>
+During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if the total order amount is higher than the minimum value set here. <br/>
 Select the minimum amount according to your Crédit Agricole contract.
 
 ### Maximum Amount
-During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if the total order amount is lower than the maximum value set here. </br>
+During checkout, the consumer can choose Guaranteed Invoice by Crédit Agricole only, if the total order amount is lower than the maximum value set here. <br/>
 Select the maximum amount according to your Crédit Agricole contract.
 
 
@@ -56,17 +56,17 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions: </br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions: <br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
-    It shows all available post-processing operations, e.g.:
-    [![Transactiondetails](img/thumbs/Credit_Agricole_GuaranteedInvoice_postpro_1_ed_scal.png)](img/Credit_Agricole_GuaranteedInvoice_postpro_1_ed.png) </br>
+    It shows all available post-processing operations, e.g.:<br/>
+    [![Transactiondetails](img/thumbs/Credit_Agricole_GuaranteedInvoice_postpro_1_ed_scal.png)](img/Credit_Agricole_GuaranteedInvoice_postpro_1_ed.png) <br/>
 
 After successful authorization, the following post-processing operations are possible:
 

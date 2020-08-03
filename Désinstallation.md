@@ -5,14 +5,14 @@ Ce module respecte les règles classiques de PrestaShop. Créez une sauvegarde c
 ## Désinstallation du module
 1. Allez sur **Modules/Module Manager.**
 
-2. Cliquez sur l’onglet **Modules.** </br>
-  <!--[![Uninstall_1](img/thumbs/Credit_Agricole_Uninstall_1_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_1_ed_sp.png) </br>-->
+2. Cliquez sur l’onglet **Modules.** <br/>
+  <!--[![Uninstall_1](img/thumbs/Credit_Agricole_Uninstall_1_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_1_ed_sp.png) <br/>-->
 
-3. Supprimez le module en cliquant sur **Désinstaller :** </br>
-  [![Uninstall_2](img/thumbs/Credit_Agricole_Uninstall_2_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_2_ed_sp.png) </br>
+3. Supprimez le module en cliquant sur **Désinstaller :** <br/>
+  [![Uninstall_2](img/thumbs/Credit_Agricole_Uninstall_2_ed_sp_scal.png)](img/Credit_Agricole_Uninstall_2_ed_sp.png) <br/>
 
-4. Confirmez la sélection en cliquant sur **Oui, désinstallez le module :** </br>
-  ![Uninstall_3](img/Credit_Agricole_Uninstall_3_ed_sp.png) </br>
+4. Confirmez la sélection en cliquant sur **Oui, désinstallez le module :** <br/>
+  ![Uninstall_3](img/Credit_Agricole_Uninstall_3_ed_sp.png) <br/>
 
 
 Après suppression, le module PrestaShop Crédit Agricole ne s’affiche plus dans la liste des **Modules.**

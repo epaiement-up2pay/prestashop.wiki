@@ -5,14 +5,14 @@ To receive your credentials, you have to conclude a Crédit Agricole contract. F
 
 ---
 
-Open the [payment-method-specific configuration page](Configuration):
+Open the [payment-method-specific configuration page](Configuration):<br/>
 
-![Going Live configuration](img/Credit_Agricole_GoingLive_ed.png) </br>
+![Going Live configuration](img/Credit_Agricole_GoingLive_ed.png) <br/>
 
 * Enter the **Merchant Account ID (MAID)** according to your Crédit Agricole contract.
 * Enter the **Secret Key** according to your Crédit Agricole contract.
-* (For Credit Card, enter the **3D Secure MAID** and **3D Secure Secret Key** according to your Crédit Agricole contract.)
+* (For Card Payments, enter the **3D Secure MAID** and **3D Secure Secret Key** according to your Crédit Agricole contract.)
 * Enter the **Crédit Agricole Server Address (URL)** according to your Crédit Agricole contract.
-* (For Credit Card, enter the **Crédit Agricole Payment Page v2 Address (WPP v2 URL)** according to your Crédit Agricole contract.)
+* (For Card Payments, enter the **Crédit Agricole Payment Page v2 Address (WPP v2 URL)** according to your Crédit Agricole contract.)
 * Enter the **Username** according to your Crédit Agricole contract.
 * Enter the **Password** according to your Crédit Agricole contract.

@@ -4,12 +4,12 @@ Alipay Cross-border est l’un des systèmes de portefeuille électronique les p
 1. Sélectionnez **Modules/Module Manager.**
 
 2. Cliquez sur l’onglet **Modules** pour afficher le module PrestaShop Crédit Agricole.
-  
-3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
-  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
 
-4. Sélectionnez l’onglet **Alipay Cross-border** pour ouvrir la page de configuration :
-  ![Configuration Alipay Cross-border](img/Credit_Agricole_Alipay_configscreen_ed.png) </br>
+3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
+  <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+
+4. Sélectionnez l’onglet **Alipay Cross-border** pour ouvrir la page de configuration :<br/>
+  ![Configuration Alipay Cross-border](img/Credit_Agricole_Alipay_configscreen_ed.png) <br/>
 
 ## Action de paiement
 Le paiement avec le mode de paiement Alipay Cross-border n’admet que l’option **Achat** qui déclenche le type de transaction **Débit.**
@@ -41,13 +41,13 @@ Si cette option est définie sur **OUI,** des données supplémentaires seront e
 3. Utilisez le bouton **Configurer** (à droite) pour accéder aux **Paramètres du mode de paiement.**
   <!--[![Configuration](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png)-->
 
-4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :
-  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
-  
-    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+4. Sélectionnez l’onglet **Transactions** (au-dessus de **Paramètres du mode de paiement)** pour ouvrir le tableau des transactions et afficher la liste de toutes les transactions réussies :<br/>
+  ![Transaction](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :
-  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Alipay_postpro_1_ed_scal.png)](img/Credit_Agricole_Alipay_postpro_1_ed.png) </br>
+    [![Options de la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
+
+5. Cliquez sur une transaction ou sur le bouton **Vue** pour ouvrir la vue détaillée de la transaction. Toutes les opérations de traitement ultérieur disponibles sont affichées, par ex. :<br/>
+  [![Détails de la transaction via la passerelle de paiement Crédit Agricole](img/thumbs/Credit_Agricole_Alipay_postpro_1_ed_scal.png)](img/Credit_Agricole_Alipay_postpro_1_ed.png) <br/>
 
 Alipay Cross-border prend en charge l’opération de traitement ultérieur **Remboursement.**  
 

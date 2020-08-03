@@ -6,9 +6,9 @@ iDEAL is a popular e-commerce payment method in the Netherlands. Consumers can m
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
 3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**
-  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
-4. Select the **iDEAL** tab to open the configuration page:
-  ![iDEAL Configuration](img/Credit_Agricole_iDEAL_configscreen_ed.png) </br>
+  <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
+4. Select the **iDEAL** tab to open the configuration page:<br/>
+  ![iDEAL Configuration](img/Credit_Agricole_iDEAL_configscreen_ed.png) <br/>
 
 ## Payment Action
 iDEAL transactions allow only payment action **Purchase,** which triggers the transaction type **debit** for payment method iDEAL.
@@ -38,17 +38,17 @@ If this feature is set to **YES,** additional data will be sent for the purpose 
 
 2. Click the **Modules** tab to display the Crédit Agricole PrestaShop Module.
 
-3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**</br>
-    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) </br>-->
+3. Use the **Configure** button (on the right) to access the **Payment Method Settings.**<br/>
+    <!--[![Configure](img/thumbs/Credit_Agricole_Configuration_ed_sp_scal.png)](img/Credit_Agricole_Configuration_ed_sp.png) <br/>-->
 
-4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:</br>
-  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) </br>
+4. Select the **Transactions** tab to open the transaction table, which lists all successful transactions:<br/>
+  ![Transaction_tab](img/Credit_Agricole_PostPro_1_ed_sp.png) <br/>
 
-    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) </br>
+    [![Transaction_table](img/thumbs/Credit_Agricole_PostPro_Transactions_1_ed_scal.png)](img/Credit_Agricole_PostPro_Transactions_1_ed.png) <br/>
 
 5. Click on a transaction or click the **View** button to open the transaction detail view.  
-    It shows all available post-processing operations, e.g.:
-    [![Transactiondetails](img/thumbs/Credit_Agricole_ideal_postpro_ed_scal.png)](img/Credit_Agricole_ideal_postpro_ed.png) </br>
+    It shows all available post-processing operations, e.g.:<br/>
+    [![Transactiondetails](img/thumbs/Credit_Agricole_ideal_postpro_ed_scal.png)](img/Credit_Agricole_ideal_postpro_ed.png) <br/>
 
 iDEAL supports the post-processing operation **Refund** via SEPA Credit Transfer. For more details on how to enable and configure refunds for iDEAL, please see the [SEPA Credit Transfer](SEPA-Credit-Transfer) page.
 
